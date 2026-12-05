@@ -1,0 +1,20 @@
+diff --git a/src/lib.rs b/src/lib.rs
+index fe9e4ec..c7b80fd 100644
+--- a/src/lib.rs
++++ b/src/lib.rs
+@@ -278,9 +278,8 @@ fn policy(namespace: &Hash, mut load: impl FnMut(Source) -> Option<State>) -> Op
+     }
+     let new = load(Source::Output)?;
+     kept_policy_lock(0, Source::Output, &policy, &old.owner)?;
+-    valid(capacity(0, Source::Output)? == capacity(0, Source::Input)?)?;
+-
+     if actor == old.owner {
++        valid(capacity(0, Source::Output)? >= capacity(0, Source::Input)?)?;
+         valid(inputs == 2 && old.owner == new.owner && old.shared_used == new.shared_used)?;
+         valid(new.shared_limit >= old.shared_limit)?;
+         for (before, after) in old.grants.into_iter().zip(new.grants) {
+@@ -298,3 +297,4 @@ fn policy(namespace: &Hash, mut load: impl FnMut(Source) -> Option<State>) -> Op
++    valid(capacity(0, Source::Output)? == capacity(0, Source::Input)?)?;
+     let delegate = old.grants.iter().position(|grant| grant.actor == actor)?;
+     valid(inputs >= 3 && old.enabled & (1 << delegate) != 0)?;
+     let grant = old.grants[delegate];

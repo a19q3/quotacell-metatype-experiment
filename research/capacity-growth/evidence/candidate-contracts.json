@@ -1,0 +1,27 @@
+{
+  "fund-lock": {
+    "bytes": 30032,
+    "ckb_data_hash": "0x5091fdcf3a633a64ede3c71bbbe607b3340f91b0a6eb165dfe85581a8ca45b23",
+    "sha256": "677a9f8133ee3c2651a7c3e7ab7e0fdc3186363387ce620571803f300e1b3c2b"
+  },
+  "composed-fund-lock": {
+    "bytes": 42392,
+    "ckb_data_hash": "0xad38d36838df597798a9a763f87c9a9e52dcf9d55dc60b747721aaf6d43b3e2f",
+    "sha256": "6a6ed121239dc7f5e785db8aa88ec46d2a933ccc534279d4910cf809d1a810b8"
+  },
+  "quota-type": {
+    "bytes": 39272,
+    "ckb_data_hash": "0x9dfc82d74276d7d44729fe684a55b621016d5594257ebd606add9ac60fdbe4bf",
+    "sha256": "e751a83a4830db3e268a0131e1f83e60e253a42ee50567809a9d68e79fe4b4b0"
+  },
+  "quota-adapter": {
+    "bytes": 61824,
+    "ckb_data_hash": "0x0199007e60b946c6bd0bb87719cccbc4b524b91e265c9a14a7a720643388becf",
+    "sha256": "bbdf74db5477927bd1ca4ef55775ba254af58a2748976dc246e34e9d0366eae6"
+  },
+  "payment-cap": {
+    "bytes": 36376,
+    "ckb_data_hash": "0xaac84be757a8a35d20e33d0fc6b675aea458c9a2f78df511502d41e4346ca76d",
+    "sha256": "76ab011f78457c64a40749f7d9eb852bc9ab19d661d9f1f2baf3c797f56e0869"
+  }
+}

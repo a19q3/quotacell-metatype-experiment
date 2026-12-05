@@ -1,0 +1,1689 @@
+{
+  "profiles": {
+    "A": {
+      "rejected": 11,
+      "committed": 10,
+      "dry_run": 1
+    },
+    "B": {
+      "rejected": 11,
+      "committed": 14,
+      "dry_run": 1
+    },
+    "C": {
+      "rejected": 12,
+      "committed": 14,
+      "dry_run": 2
+    },
+    "D": {
+      "rejected": 14,
+      "committed": 14,
+      "dry_run": 2
+    },
+    "E": {
+      "rejected": 16,
+      "committed": 15,
+      "dry_run": 4
+    }
+  },
+  "interface_check_names": {
+    "fixed": [],
+    "semantic_state": [
+      "incorrect_reference",
+      "reordered_outputs"
+    ],
+    "group_message": [
+      "incorrect_reference",
+      "reordered_outputs",
+      "missing_group_reference"
+    ]
+  },
+  "rejection_signature_changes": [],
+  "cycle_delta_candidate_minus_baseline": {
+    "count": 80,
+    "min": -35537,
+    "max": 49990
+  },
+  "measurement_differences": [
+    {
+      "path": "/variants/B/capacity_ckb/custom_code_and_table_cells/fund-lock",
+      "kind": "fund-lock",
+      "candidate": 30093,
+      "baseline": 30101
+    },
+    {
+      "path": "/variants/B/capacity_ckb/custom_code_and_table_cells/quota-type",
+      "kind": "quota-type",
+      "candidate": 39333,
+      "baseline": 39309
+    },
+    {
+      "path": "/variants/C/capacity_ckb/custom_code_and_table_cells/composed-fund-lock",
+      "kind": "composed-fund-lock",
+      "candidate": 42453,
+      "baseline": 42461
+    },
+    {
+      "path": "/variants/C/capacity_ckb/custom_code_and_table_cells/quota-adapter",
+      "kind": "quota-adapter",
+      "candidate": 61885,
+      "baseline": 61861
+    },
+    {
+      "path": "/variants/D/capacity_ckb/custom_code_and_table_cells/composed-fund-lock",
+      "kind": "composed-fund-lock",
+      "candidate": 42453,
+      "baseline": 42461
+    },
+    {
+      "path": "/variants/D/capacity_ckb/custom_code_and_table_cells/quota-adapter",
+      "kind": "quota-adapter",
+      "candidate": 61885,
+      "baseline": 61861
+    },
+    {
+      "path": "/variants/E/capacity_ckb/custom_code_and_table_cells/composed-fund-lock",
+      "kind": "composed-fund-lock",
+      "candidate": 42453,
+      "baseline": 42461
+    },
+    {
+      "path": "/variants/E/capacity_ckb/custom_code_and_table_cells/quota-adapter",
+      "kind": "quota-adapter",
+      "candidate": 61885,
+      "baseline": 61861
+    }
+  ],
+  "all_differences": [
+    {
+      "path": "/interfaces/fixed/payment/cycles",
+      "kind": "cycles",
+      "candidate": 2319179,
+      "baseline": 2332187
+    },
+    {
+      "path": "/interfaces/fixed/payment/tx_hash",
+      "kind": "tx_hash",
+      "candidate": "0x6f8bb85a71dce04b42d0ef2e6c01adaee6e0a2f42de1a780ce8549b16fce08ab",
+      "baseline": "0x173c3bc1a1ff6509a4c6f9cbb8eb2cd7a5081d860689dad3e1bdbb0af902d700"
+    },
+    {
+      "path": "/interfaces/group_message/payment/cycles",
+      "kind": "cycles",
+      "candidate": 2349466,
+      "baseline": 2356196
+    },
+    {
+      "path": "/interfaces/group_message/payment/tx_hash",
+      "kind": "tx_hash",
+      "candidate": "0x6c0240e29d727680f9279cbbc2c096eef65a6247ec663916b6167e6cd3aff1a5",
+      "baseline": "0x69e45bdca03e14082921aa64fa663f0d48f533475c2cbc6ca4dd0e6af3a260f7"
+    },
+    {
+      "path": "/interfaces/semantic_state/payment/cycles",
+      "kind": "cycles",
+      "candidate": 2336067,
+      "baseline": 2327708
+    },
+    {
+      "path": "/interfaces/semantic_state/payment/tx_hash",
+      "kind": "tx_hash",
+      "candidate": "0xc7c0fa1ca506ca684f161c8443aac7e8ed04b2904be8c040418198c1a4b37911",
+      "baseline": "0x8c56cd86ab659eebee820901d83184c3faedff37b3931f36e383a65d4824524d"
+    },
+    {
+      "path": "/original_quota_sha256",
+      "kind": "original_quota_sha256",
+      "candidate": "bbdf74db5477927bd1ca4ef55775ba254af58a2748976dc246e34e9d0366eae6",
+      "baseline": "3e390697cd063ed0324e013150d0b1881651228e04c791bf7fb02dfdba27fb6e"
+    },
+    {
+      "path": "/variants/A/tests/close/cycles",
+      "kind": "cycles",
+      "candidate": 1776272,
+      "baseline": 1767872
+    },
+    {
+      "path": "/variants/A/tests/close/tx_hash",
+      "kind": "tx_hash",
+      "candidate": "0xf9265397ef1d177cdc81a82957b236d5785bd54e7820b39e4f4cdc6be123465f",
+      "baseline": "0x77b774188d801c80fe69a1b6cbcc96b99b5f3b624939258803cd86dc5440b716"
+    },
+    {
+      "path": "/variants/A/tests/create/cycles",
+      "kind": "cycles",
+      "candidate": 1728195,
+      "baseline": 1709595
+    },
+    {
+      "path": "/variants/A/tests/create/tx_hash",
+      "kind": "tx_hash",
+      "candidate": "0x4d470a2376b2d2ecccab777aa6a8a7cb1088c7ce5ec28c54224aaf7b79f09d12",
+      "baseline": "0x0e5d6cff602344a1e12edec5e1c029967251b7e12f77bb3ebe2a6d2bfebca4bd"
+    },
+    {
+      "path": "/variants/A/tests/delegate_1/cycles",
+      "kind": "cycles",
+      "candidate": 1792465,
+      "baseline": 1797226
+    },
+    {
+      "path": "/variants/A/tests/delegate_1/tx_hash",
+      "kind": "tx_hash",
+      "candidate": "0x5392fd4e81d7d497a135482d0946eec44a6316d268ae297acc831b5a84f4ff3c",
+      "baseline": "0x76900fe278a7509bddc8f90337470072e808e427c6d59d1db6a58ffb8cbe08e6"
+    },
+    {
+      "path": "/variants/A/tests/delegate_2_exhaust_allowance/cycles",
+      "kind": "cycles",
+      "candidate": 1792133,
+      "baseline": 1817789
+    },
+    {
+      "path": "/variants/A/tests/delegate_2_exhaust_allowance/tx_hash",
+      "kind": "tx_hash",
+      "candidate": "0x6418856515448fd4a2b6eee0787546833196a3ce8a11e0c9a78ffe36abc548bf",
+      "baseline": "0xef819049bb6b1ed62886540f74b8dc6a821a2871d9be8d4ae6350ebe8095582c"
+    },
+    {
+      "path": "/variants/A/tests/delegate_2_multi_fund/cycles",
+      "kind": "cycles",
+      "candidate": 1823733,
+      "baseline": 1773743
+    },
+    {
+      "path": "/variants/A/tests/delegate_2_multi_fund/tx_hash",
+      "kind": "tx_hash",
+      "candidate": "0x94cd11152d1844821e8118d7b7c730310d085207ce346f95000cd6accce94fa5",
+      "baseline": "0xdc7ef86cd2f66b77bfc8ed0d5ced50b165eb16ce72bb0a759c0aa4da19e251fc"
+    },
+    {
+      "path": "/variants/A/tests/deposit/cycles",
+      "kind": "cycles",
+      "candidate": 1624805,
+      "baseline": 1651353
+    },
+    {
+      "path": "/variants/A/tests/deposit/tx_hash",
+      "kind": "tx_hash",
+      "candidate": "0x1cd1dbb7316a76fc251890f0371f4fd8cdfaae1a4ebb7f2810e6fe22c5d47244",
+      "baseline": "0xe598534cb371fe6b797d6c78901a30be5f17fd6625a73ac7e4c64c4fa45ec2bb"
+    },
+    {
+      "path": "/variants/A/tests/late_deposit/cycles",
+      "kind": "cycles",
+      "candidate": 1645459,
+      "baseline": 1644293
+    },
+    {
+      "path": "/variants/A/tests/late_deposit/tx_hash",
+      "kind": "tx_hash",
+      "candidate": "0xd067d25668af773fb5a3499532b484092209857ad29ed7107a7cf72b64d3dffe",
+      "baseline": "0x0e35c31b37b25668bcdfbb8fa416e09287e9dd729dccaf763dac101e4e1bff64"
+    },
+    {
+      "path": "/variants/A/tests/late_owner_recovery/cycles",
+      "kind": "cycles",
+      "candidate": 1742702,
+      "baseline": 1717259
+    },
+    {
+      "path": "/variants/A/tests/late_owner_recovery/tx_hash",
+      "kind": "tx_hash",
+      "candidate": "0xe03b9bdc3b227be6d3ad947fbcbb2eb6436856aa0b0a99fb0dd1be68b3fdad58",
+      "baseline": "0x135c4d454747a092693146b229f0d9d74f2d8fe5bdd61407bfc35f74f713dc4c"
+    },
+    {
+      "path": "/variants/A/tests/owner_revocation/cycles",
+      "kind": "cycles",
+      "candidate": 1773406,
+      "baseline": 1760287
+    },
+    {
+      "path": "/variants/A/tests/owner_revocation/tx_hash",
+      "kind": "tx_hash",
+      "candidate": "0x66b3201a3f500a6d2cd7a82f679c4991f7195188fa85621845fa0f8e9c3774af",
+      "baseline": "0x980488e2f206969b8f6511cabc94c3d2ac482633494ce001cd567fe15ff2a137"
+    },
+    {
+      "path": "/variants/A/tests/replenishment/cycles",
+      "kind": "cycles",
+      "candidate": 1652552,
+      "baseline": 1610221
+    },
+    {
+      "path": "/variants/A/tests/replenishment/tx_hash",
+      "kind": "tx_hash",
+      "candidate": "0x5fd75fc9f0268c05175d7461cfdbf70e790def185bfba4d12e7ed65ffe245ce3",
+      "baseline": "0x668a2212777e8770979e2a094e1db34f130c96cab562deafeb8945f38c74b6f9"
+    },
+    {
+      "path": "/variants/A/tests/revocation_control/cycles",
+      "kind": "cycles",
+      "candidate": 1810872,
+      "baseline": 1782804
+    },
+    {
+      "path": "/variants/A/tests/revocation_control/payment_intent/actor",
+      "kind": "actor",
+      "candidate": "0x2418be875be361b70222f1ef9f4b81c16547906c6009cd5d0c4583bb12b924a7",
+      "baseline": "0x94643cac9277114493601073acd7446ac4a219515a319fcf4fe72341d08dbacc"
+    },
+    {
+      "path": "/variants/A/tests/revocation_control/payment_intent/fund_inputs/0/tx_hash",
+      "kind": "tx_hash",
+      "candidate": "0x5392fd4e81d7d497a135482d0946eec44a6316d268ae297acc831b5a84f4ff3c",
+      "baseline": "0x76900fe278a7509bddc8f90337470072e808e427c6d59d1db6a58ffb8cbe08e6"
+    },
+    {
+      "path": "/variants/A/tests/revocation_control/payment_intent/quota_successor_hash",
+      "kind": "quota_successor_hash",
+      "candidate": "0xeeb2a8cfcb06ad86a612160a8b7d32803c0abc6346684a6545c31e5719aab614",
+      "baseline": "0x9db667a0e6a4cf0330792930d9e738d68e67fe491e60b4488e2bc96d9ba028c4"
+    },
+    {
+      "path": "/variants/A/tests/revocation_control/payment_intent/recipient",
+      "kind": "recipient",
+      "candidate": "0xb6b29aae1dc898656c959513e8e21ad81ea720ca77cf20fb4c4696d9f0852d59",
+      "baseline": "0xebfbc40543cb95ab9f58e8075c199c52df3520b6b4ed16b9273a423514313775"
+    },
+    {
+      "path": "/variants/A/tests/revoked_delegate/payment_intent/actor",
+      "kind": "actor",
+      "candidate": "0x2418be875be361b70222f1ef9f4b81c16547906c6009cd5d0c4583bb12b924a7",
+      "baseline": "0x94643cac9277114493601073acd7446ac4a219515a319fcf4fe72341d08dbacc"
+    },
+    {
+      "path": "/variants/A/tests/revoked_delegate/payment_intent/fund_inputs/0/tx_hash",
+      "kind": "tx_hash",
+      "candidate": "0x5392fd4e81d7d497a135482d0946eec44a6316d268ae297acc831b5a84f4ff3c",
+      "baseline": "0x76900fe278a7509bddc8f90337470072e808e427c6d59d1db6a58ffb8cbe08e6"
+    },
+    {
+      "path": "/variants/A/tests/revoked_delegate/payment_intent/quota_successor_hash",
+      "kind": "quota_successor_hash",
+      "candidate": "0x3d9391cf06b0aa136bfee91265a9bc515e6e5803faa003c7ffbb5b621d25fede",
+      "baseline": "0x4947334c3a3161c6f33f10f9111f028152c1c4891c1236ec21eb2f00f9aa2690"
+    },
+    {
+      "path": "/variants/A/tests/revoked_delegate/payment_intent/recipient",
+      "kind": "recipient",
+      "candidate": "0xb6b29aae1dc898656c959513e8e21ad81ea720ca77cf20fb4c4696d9f0852d59",
+      "baseline": "0xebfbc40543cb95ab9f58e8075c199c52df3520b6b4ed16b9273a423514313775"
+    },
+    {
+      "path": "/variants/B/capacity_ckb/custom_code_and_table_cells/fund-lock",
+      "kind": "fund-lock",
+      "candidate": 30093,
+      "baseline": 30101
+    },
+    {
+      "path": "/variants/B/capacity_ckb/custom_code_and_table_cells/quota-type",
+      "kind": "quota-type",
+      "candidate": 39333,
+      "baseline": 39309
+    },
+    {
+      "path": "/variants/B/code_hashes/fund-lock/bytes",
+      "kind": "bytes",
+      "candidate": 30032,
+      "baseline": 30040
+    },
+    {
+      "path": "/variants/B/code_hashes/fund-lock/ckb_data_hash",
+      "kind": "ckb_data_hash",
+      "candidate": "0x5091fdcf3a633a64ede3c71bbbe607b3340f91b0a6eb165dfe85581a8ca45b23",
+      "baseline": "0x88143c8b3303f1223261364fc932a0c42ce9b4cc76c0e9fc293baabc9eff6367"
+    },
+    {
+      "path": "/variants/B/code_hashes/fund-lock/sha256",
+      "kind": "sha256",
+      "candidate": "677a9f8133ee3c2651a7c3e7ab7e0fdc3186363387ce620571803f300e1b3c2b",
+      "baseline": "3b316736197e058647e060d6764ea90e9e13b9d99d00c05a359734f8c5a3ed4d"
+    },
+    {
+      "path": "/variants/B/code_hashes/quota-type/bytes",
+      "kind": "bytes",
+      "candidate": 39272,
+      "baseline": 39248
+    },
+    {
+      "path": "/variants/B/code_hashes/quota-type/ckb_data_hash",
+      "kind": "ckb_data_hash",
+      "candidate": "0x9dfc82d74276d7d44729fe684a55b621016d5594257ebd606add9ac60fdbe4bf",
+      "baseline": "0x3386245724eecceb8158c938719220cadc51006dee5e69e583a9d75f1dfe438b"
+    },
+    {
+      "path": "/variants/B/code_hashes/quota-type/sha256",
+      "kind": "sha256",
+      "candidate": "e751a83a4830db3e268a0131e1f83e60e253a42ee50567809a9d68e79fe4b4b0",
+      "baseline": "035d3cd393a4bbb0717d2c754fde0f98b368efffe7525af66ac0bcc523ad1f68"
+    },
+    {
+      "path": "/variants/B/tests/active_owner_independent_recovery/cycles",
+      "kind": "cycles",
+      "candidate": 1647887,
+      "baseline": 1655152
+    },
+    {
+      "path": "/variants/B/tests/active_owner_independent_recovery/tx_hash",
+      "kind": "tx_hash",
+      "candidate": "0x4e632c49342042e293a15f978195d8546cd8b15eb636850ea73dff4a84eebe70",
+      "baseline": "0xc8db187edd73125f560034c92ab720d456b7483692ee4abd87a880549a4dbadf"
+    },
+    {
+      "path": "/variants/B/tests/close/cycles",
+      "kind": "cycles",
+      "candidate": 1712146,
+      "baseline": 1686324
+    },
+    {
+      "path": "/variants/B/tests/close/tx_hash",
+      "kind": "tx_hash",
+      "candidate": "0xc188cfe16bf953b2b62985bafba32b4135b5bd765a968535fc88478df724aac5",
+      "baseline": "0x432b66f87b3dd3c5eea509622fbc0a44c8a9cec740695ee1b520539f265fda8e"
+    },
+    {
+      "path": "/variants/B/tests/counter_reset_rejected/rejected",
+      "kind": "rejected",
+      "candidate": "{'code': -302, 'message': 'TransactionFailedToVerify: Script(TransactionScriptError { source: Inputs[0].Type, cause: ValidationFailure: see error code 52 on page https://nervosnetwork.github.io/ckb-script-error-codes/by-data-hash/9dfc82d74276d7d44729fe684a55b621016d5594257ebd606add9ac60fdbe4bf.html#52 })', 'data': 'Error { kind: Script, inner: TransactionScriptError { source: Inputs[0].Type, cause: ValidationFailure: see error code 52 on page https://nervosnetwork.github.io/ckb-script-error-codes/by-data-hash/9dfc82d74276d7d44729fe684a55b621016d5594257ebd606add9ac60fdbe4bf.html#52 } }'}",
+      "baseline": "{'code': -302, 'message': 'TransactionFailedToVerify: Script(TransactionScriptError { source: Inputs[0].Type, cause: ValidationFailure: see error code 52 on page https://nervosnetwork.github.io/ckb-script-error-codes/by-data-hash/3386245724eecceb8158c938719220cadc51006dee5e69e583a9d75f1dfe438b.html#52 })', 'data': 'Error { kind: Script, inner: TransactionScriptError { source: Inputs[0].Type, cause: ValidationFailure: see error code 52 on page https://nervosnetwork.github.io/ckb-script-error-codes/by-data-hash/3386245724eecceb8158c938719220cadc51006dee5e69e583a9d75f1dfe438b.html#52 } }'}"
+    },
+    {
+      "path": "/variants/B/tests/create/cycles",
+      "kind": "cycles",
+      "candidate": 1693145,
+      "baseline": 1692294
+    },
+    {
+      "path": "/variants/B/tests/create/tx_hash",
+      "kind": "tx_hash",
+      "candidate": "0xd57a3d6ed1eb31d0b62f392cd978b5c7411f4571ce8b6005d059ac8728867e26",
+      "baseline": "0xa790b7fa45c3d5782e0be831d400ffe1d10e53e5605324fa8d590bc4490f038a"
+    },
+    {
+      "path": "/variants/B/tests/delegate_1/cycles",
+      "kind": "cycles",
+      "candidate": 1790044,
+      "baseline": 1792292
+    },
+    {
+      "path": "/variants/B/tests/delegate_1/tx_hash",
+      "kind": "tx_hash",
+      "candidate": "0xb109f6d942956ff6efd41ae5305098fca661d145d47f60c747e672e6720d7cc8",
+      "baseline": "0x7394becfb3fae3b48a1a043a8d9b071d910ddfccbd1ce63ea7256b238d4c5bf0"
+    },
+    {
+      "path": "/variants/B/tests/delegate_2_exhaust_allowance/cycles",
+      "kind": "cycles",
+      "candidate": 1796580,
+      "baseline": 1791245
+    },
+    {
+      "path": "/variants/B/tests/delegate_2_exhaust_allowance/tx_hash",
+      "kind": "tx_hash",
+      "candidate": "0xa3d839130b449b82b709289f037090c13a0710c62e29b4498f6dc9480f209625",
+      "baseline": "0x702b393e1523cc0d18d82e3a105a29b62675fd80de507a8e1f18fff9f62c4dab"
+    },
+    {
+      "path": "/variants/B/tests/delegate_2_multi_fund/cycles",
+      "kind": "cycles",
+      "candidate": 1803100,
+      "baseline": 1787041
+    },
+    {
+      "path": "/variants/B/tests/delegate_2_multi_fund/tx_hash",
+      "kind": "tx_hash",
+      "candidate": "0xd6802fe476648f8e83aafd1bd6bd250de3ada77bab166c549f751e9b5fd26482",
+      "baseline": "0x5fa6c5cca70d3da1c20ebeeb25e3dfff1c19295a12422387fc41d8741e88ad62"
+    },
+    {
+      "path": "/variants/B/tests/delegate_after_close/rejected",
+      "kind": "rejected",
+      "candidate": "{'code': -302, 'message': 'TransactionFailedToVerify: Script(TransactionScriptError { source: Inputs[1].Lock, cause: ValidationFailure: see error code 51 on page https://nervosnetwork.github.io/ckb-script-error-codes/by-data-hash/5091fdcf3a633a64ede3c71bbbe607b3340f91b0a6eb165dfe85581a8ca45b23.html#51 })', 'data': 'Error { kind: Script, inner: TransactionScriptError { source: Inputs[1].Lock, cause: ValidationFailure: see error code 51 on page https://nervosnetwork.github.io/ckb-script-error-codes/by-data-hash/5091fdcf3a633a64ede3c71bbbe607b3340f91b0a6eb165dfe85581a8ca45b23.html#51 } }'}",
+      "baseline": "{'code': -302, 'message': 'TransactionFailedToVerify: Script(TransactionScriptError { source: Inputs[1].Lock, cause: ValidationFailure: see error code 51 on page https://nervosnetwork.github.io/ckb-script-error-codes/by-data-hash/88143c8b3303f1223261364fc932a0c42ce9b4cc76c0e9fc293baabc9eff6367.html#51 })', 'data': 'Error { kind: Script, inner: TransactionScriptError { source: Inputs[1].Lock, cause: ValidationFailure: see error code 51 on page https://nervosnetwork.github.io/ckb-script-error-codes/by-data-hash/88143c8b3303f1223261364fc932a0c42ce9b4cc76c0e9fc293baabc9eff6367.html#51 } }'}"
+    },
+    {
+      "path": "/variants/B/tests/deposit/cycles",
+      "kind": "cycles",
+      "candidate": 1630521,
+      "baseline": 1647757
+    },
+    {
+      "path": "/variants/B/tests/deposit/tx_hash",
+      "kind": "tx_hash",
+      "candidate": "0x419b73ecdc504b9889ca3a52bcceec830ed59e87e6ae5d0dc2b1af6f0cacdc15",
+      "baseline": "0xb6c1b0782893bcd79ef871b615d185df778c9c885c07487aa9c91fabd885bdb9"
+    },
+    {
+      "path": "/variants/B/tests/deposit_for_close/cycles",
+      "kind": "cycles",
+      "candidate": 1664312,
+      "baseline": 1645550
+    },
+    {
+      "path": "/variants/B/tests/deposit_for_close/tx_hash",
+      "kind": "tx_hash",
+      "candidate": "0x672eb2e14819107cf5da540b013a240a6610ee99ee094a4cec3b4a2fa4f98469",
+      "baseline": "0xcf3fa961e6c76e50b5469a5f1c74eba03277e0e15a59c1c574feda4ceb29995c"
+    },
+    {
+      "path": "/variants/B/tests/duplicate_policy/rejected",
+      "kind": "rejected",
+      "candidate": "{'code': -302, 'message': 'TransactionFailedToVerify: Script(TransactionScriptError { source: Inputs[0].Type, cause: ValidationFailure: see error code 52 on page https://nervosnetwork.github.io/ckb-script-error-codes/by-data-hash/9dfc82d74276d7d44729fe684a55b621016d5594257ebd606add9ac60fdbe4bf.html#52 })', 'data': 'Error { kind: Script, inner: TransactionScriptError { source: Inputs[0].Type, cause: ValidationFailure: see error code 52 on page https://nervosnetwork.github.io/ckb-script-error-codes/by-data-hash/9dfc82d74276d7d44729fe684a55b621016d5594257ebd606add9ac60fdbe4bf.html#52 } }'}",
+      "baseline": "{'code': -302, 'message': 'TransactionFailedToVerify: Script(TransactionScriptError { source: Inputs[0].Type, cause: ValidationFailure: see error code 52 on page https://nervosnetwork.github.io/ckb-script-error-codes/by-data-hash/3386245724eecceb8158c938719220cadc51006dee5e69e583a9d75f1dfe438b.html#52 })', 'data': 'Error { kind: Script, inner: TransactionScriptError { source: Inputs[0].Type, cause: ValidationFailure: see error code 52 on page https://nervosnetwork.github.io/ckb-script-error-codes/by-data-hash/3386245724eecceb8158c938719220cadc51006dee5e69e583a9d75f1dfe438b.html#52 } }'}"
+    },
+    {
+      "path": "/variants/B/tests/late_deposit/cycles",
+      "kind": "cycles",
+      "candidate": 1620174,
+      "baseline": 1618796
+    },
+    {
+      "path": "/variants/B/tests/late_deposit/tx_hash",
+      "kind": "tx_hash",
+      "candidate": "0xe4142c60353d3e78bae83fd7b302af2fe93e18d9604c6e1d7bec8e38c4cf045c",
+      "baseline": "0x16900e884421d2510e58b150c74d38524693108bc613ab87fd8bb9164e57d39c"
+    },
+    {
+      "path": "/variants/B/tests/late_owner_recovery/cycles",
+      "kind": "cycles",
+      "candidate": 1654705,
+      "baseline": 1641606
+    },
+    {
+      "path": "/variants/B/tests/late_owner_recovery/tx_hash",
+      "kind": "tx_hash",
+      "candidate": "0xfc913b9c02e3e96025688ddda912f4cdabdce3a50525f0d5a0ce64e4f9c1b79f",
+      "baseline": "0x8b9e7fc493ae98d5831179b00f1ff1f280dd22af30e70cd056cea1732663d1ac"
+    },
+    {
+      "path": "/variants/B/tests/malformed_late_deposit/cycles",
+      "kind": "cycles",
+      "candidate": 1645417,
+      "baseline": 1605103
+    },
+    {
+      "path": "/variants/B/tests/malformed_late_deposit/tx_hash",
+      "kind": "tx_hash",
+      "candidate": "0x1614f22386118d8a7cbe87f5d7946fd6eb669cd5f3187d15fbd7461964196362",
+      "baseline": "0xbc9eeeb6952cf0ef1229af3c154c0440d05c22ea37a149456f4b970a1564ccad"
+    },
+    {
+      "path": "/variants/B/tests/malformed_native_recovery/cycles",
+      "kind": "cycles",
+      "candidate": 1667599,
+      "baseline": 1658343
+    },
+    {
+      "path": "/variants/B/tests/malformed_native_recovery/tx_hash",
+      "kind": "tx_hash",
+      "candidate": "0x9c4f61a538395ee224b1236b2e2d0d9f56369ab98ecff9a731ff934758705674",
+      "baseline": "0xde0b396e53c740fcbc55164199e520accba5205b99c5db78f0ba7018d04bf669"
+    },
+    {
+      "path": "/variants/B/tests/namespace_reuse/rejected",
+      "kind": "rejected",
+      "candidate": "{'code': -302, 'message': 'TransactionFailedToVerify: Script(TransactionScriptError { source: Outputs[0].Type, cause: ValidationFailure: see error code 52 on page https://nervosnetwork.github.io/ckb-script-error-codes/by-data-hash/9dfc82d74276d7d44729fe684a55b621016d5594257ebd606add9ac60fdbe4bf.html#52 })', 'data': 'Error { kind: Script, inner: TransactionScriptError { source: Outputs[0].Type, cause: ValidationFailure: see error code 52 on page https://nervosnetwork.github.io/ckb-script-error-codes/by-data-hash/9dfc82d74276d7d44729fe684a55b621016d5594257ebd606add9ac60fdbe4bf.html#52 } }'}",
+      "baseline": "{'code': -302, 'message': 'TransactionFailedToVerify: Script(TransactionScriptError { source: Outputs[0].Type, cause: ValidationFailure: see error code 52 on page https://nervosnetwork.github.io/ckb-script-error-codes/by-data-hash/3386245724eecceb8158c938719220cadc51006dee5e69e583a9d75f1dfe438b.html#52 })', 'data': 'Error { kind: Script, inner: TransactionScriptError { source: Outputs[0].Type, cause: ValidationFailure: see error code 52 on page https://nervosnetwork.github.io/ckb-script-error-codes/by-data-hash/3386245724eecceb8158c938719220cadc51006dee5e69e583a9d75f1dfe438b.html#52 } }'}"
+    },
+    {
+      "path": "/variants/B/tests/owner_revocation/cycles",
+      "kind": "cycles",
+      "candidate": 1714181,
+      "baseline": 1727636
+    },
+    {
+      "path": "/variants/B/tests/owner_revocation/tx_hash",
+      "kind": "tx_hash",
+      "candidate": "0x48fc4f2c03bba12c777151f07c2982152b253127b51011fb14030ae99abfb395",
+      "baseline": "0x0e8333a79e5dfbeb9d372aa8ed940f738bb9e9b2e33e9ac89f7164b5d1e3e27d"
+    },
+    {
+      "path": "/variants/B/tests/policy_identity_substitution/rejected",
+      "kind": "rejected",
+      "candidate": "{'code': -302, 'message': 'TransactionFailedToVerify: Script(TransactionScriptError { source: Outputs[0].Type, cause: ValidationFailure: see error code 52 on page https://nervosnetwork.github.io/ckb-script-error-codes/by-data-hash/9dfc82d74276d7d44729fe684a55b621016d5594257ebd606add9ac60fdbe4bf.html#52 })', 'data': 'Error { kind: Script, inner: TransactionScriptError { source: Outputs[0].Type, cause: ValidationFailure: see error code 52 on page https://nervosnetwork.github.io/ckb-script-error-codes/by-data-hash/9dfc82d74276d7d44729fe684a55b621016d5594257ebd606add9ac60fdbe4bf.html#52 } }'}",
+      "baseline": "{'code': -302, 'message': 'TransactionFailedToVerify: Script(TransactionScriptError { source: Outputs[0].Type, cause: ValidationFailure: see error code 52 on page https://nervosnetwork.github.io/ckb-script-error-codes/by-data-hash/3386245724eecceb8158c938719220cadc51006dee5e69e583a9d75f1dfe438b.html#52 })', 'data': 'Error { kind: Script, inner: TransactionScriptError { source: Outputs[0].Type, cause: ValidationFailure: see error code 52 on page https://nervosnetwork.github.io/ckb-script-error-codes/by-data-hash/3386245724eecceb8158c938719220cadc51006dee5e69e583a9d75f1dfe438b.html#52 } }'}"
+    },
+    {
+      "path": "/variants/B/tests/replenishment/cycles",
+      "kind": "cycles",
+      "candidate": 1620239,
+      "baseline": 1654758
+    },
+    {
+      "path": "/variants/B/tests/replenishment/tx_hash",
+      "kind": "tx_hash",
+      "candidate": "0xa02d92f205de51c22b75f7e0a2e0fc02a07f187b4bdbc208433195e394bc1093",
+      "baseline": "0x50a5fdca326df0f3da29d00abab151a9d042168bb222d7809502b3aecf91f70c"
+    },
+    {
+      "path": "/variants/B/tests/revocation_control/cycles",
+      "kind": "cycles",
+      "candidate": 1792472,
+      "baseline": 1768528
+    },
+    {
+      "path": "/variants/B/tests/revocation_control/payment_intent/actor",
+      "kind": "actor",
+      "candidate": "0xf6985a22988b32fe1801b38024101d48a09efb9fae949179ba89d1ae4509f351",
+      "baseline": "0x98208ed4b2c20057e7de101419ad81286a5caa8f7599774419c46c16781104f1"
+    },
+    {
+      "path": "/variants/B/tests/revocation_control/payment_intent/fund_inputs/0/tx_hash",
+      "kind": "tx_hash",
+      "candidate": "0xb109f6d942956ff6efd41ae5305098fca661d145d47f60c747e672e6720d7cc8",
+      "baseline": "0x7394becfb3fae3b48a1a043a8d9b071d910ddfccbd1ce63ea7256b238d4c5bf0"
+    },
+    {
+      "path": "/variants/B/tests/revocation_control/payment_intent/quota_successor_hash",
+      "kind": "quota_successor_hash",
+      "candidate": "0x45e2b9658c05b150d9e0944dfad626f8170b491682737d08085c006329fbd86e",
+      "baseline": "0xd232d68bbf9bee6bccbf9bcabf528e271908bf2fa532ce0913463bc0bc658c1d"
+    },
+    {
+      "path": "/variants/B/tests/revocation_control/payment_intent/recipient",
+      "kind": "recipient",
+      "candidate": "0x3725b9a0d735386c5250925c821e3331b811b5d830e2ae23cb718904a95534f8",
+      "baseline": "0x2b4e02bec7fa84ef5bbc3556246be6ac2a518471e7b54ec9600a61ed88aaaf0a"
+    },
+    {
+      "path": "/variants/B/tests/revoked_delegate/payment_intent/actor",
+      "kind": "actor",
+      "candidate": "0xf6985a22988b32fe1801b38024101d48a09efb9fae949179ba89d1ae4509f351",
+      "baseline": "0x98208ed4b2c20057e7de101419ad81286a5caa8f7599774419c46c16781104f1"
+    },
+    {
+      "path": "/variants/B/tests/revoked_delegate/payment_intent/fund_inputs/0/tx_hash",
+      "kind": "tx_hash",
+      "candidate": "0xb109f6d942956ff6efd41ae5305098fca661d145d47f60c747e672e6720d7cc8",
+      "baseline": "0x7394becfb3fae3b48a1a043a8d9b071d910ddfccbd1ce63ea7256b238d4c5bf0"
+    },
+    {
+      "path": "/variants/B/tests/revoked_delegate/payment_intent/quota_successor_hash",
+      "kind": "quota_successor_hash",
+      "candidate": "0x6dbed2ad82c1c6528c61557060708d2eb85063f7533317465d934dc6574d5e5a",
+      "baseline": "0xed36844e94e6f15b2e9a839045f45e97933aceb05c0a5605fae1b923913cbc13"
+    },
+    {
+      "path": "/variants/B/tests/revoked_delegate/payment_intent/recipient",
+      "kind": "recipient",
+      "candidate": "0x3725b9a0d735386c5250925c821e3331b811b5d830e2ae23cb718904a95534f8",
+      "baseline": "0x2b4e02bec7fa84ef5bbc3556246be6ac2a518471e7b54ec9600a61ed88aaaf0a"
+    },
+    {
+      "path": "/variants/B/tests/revoked_delegate/rejected",
+      "kind": "rejected",
+      "candidate": "{'code': -302, 'message': 'TransactionFailedToVerify: Script(TransactionScriptError { source: Inputs[0].Type, cause: ValidationFailure: see error code 52 on page https://nervosnetwork.github.io/ckb-script-error-codes/by-data-hash/9dfc82d74276d7d44729fe684a55b621016d5594257ebd606add9ac60fdbe4bf.html#52 })', 'data': 'Error { kind: Script, inner: TransactionScriptError { source: Inputs[0].Type, cause: ValidationFailure: see error code 52 on page https://nervosnetwork.github.io/ckb-script-error-codes/by-data-hash/9dfc82d74276d7d44729fe684a55b621016d5594257ebd606add9ac60fdbe4bf.html#52 } }'}",
+      "baseline": "{'code': -302, 'message': 'TransactionFailedToVerify: Script(TransactionScriptError { source: Inputs[0].Type, cause: ValidationFailure: see error code 52 on page https://nervosnetwork.github.io/ckb-script-error-codes/by-data-hash/3386245724eecceb8158c938719220cadc51006dee5e69e583a9d75f1dfe438b.html#52 })', 'data': 'Error { kind: Script, inner: TransactionScriptError { source: Inputs[0].Type, cause: ValidationFailure: see error code 52 on page https://nervosnetwork.github.io/ckb-script-error-codes/by-data-hash/3386245724eecceb8158c938719220cadc51006dee5e69e583a9d75f1dfe438b.html#52 } }'}"
+    },
+    {
+      "path": "/variants/B/tests/shared_exhausted/rejected",
+      "kind": "rejected",
+      "candidate": "{'code': -302, 'message': 'TransactionFailedToVerify: Script(TransactionScriptError { source: Inputs[0].Type, cause: ValidationFailure: see error code 52 on page https://nervosnetwork.github.io/ckb-script-error-codes/by-data-hash/9dfc82d74276d7d44729fe684a55b621016d5594257ebd606add9ac60fdbe4bf.html#52 })', 'data': 'Error { kind: Script, inner: TransactionScriptError { source: Inputs[0].Type, cause: ValidationFailure: see error code 52 on page https://nervosnetwork.github.io/ckb-script-error-codes/by-data-hash/9dfc82d74276d7d44729fe684a55b621016d5594257ebd606add9ac60fdbe4bf.html#52 } }'}",
+      "baseline": "{'code': -302, 'message': 'TransactionFailedToVerify: Script(TransactionScriptError { source: Inputs[0].Type, cause: ValidationFailure: see error code 52 on page https://nervosnetwork.github.io/ckb-script-error-codes/by-data-hash/3386245724eecceb8158c938719220cadc51006dee5e69e583a9d75f1dfe438b.html#52 })', 'data': 'Error { kind: Script, inner: TransactionScriptError { source: Inputs[0].Type, cause: ValidationFailure: see error code 52 on page https://nervosnetwork.github.io/ckb-script-error-codes/by-data-hash/3386245724eecceb8158c938719220cadc51006dee5e69e583a9d75f1dfe438b.html#52 } }'}"
+    },
+    {
+      "path": "/variants/B/tests/unauthorised_retirement/rejected",
+      "kind": "rejected",
+      "candidate": "{'code': -302, 'message': 'TransactionFailedToVerify: Script(TransactionScriptError { source: Inputs[0].Type, cause: ValidationFailure: see error code 52 on page https://nervosnetwork.github.io/ckb-script-error-codes/by-data-hash/9dfc82d74276d7d44729fe684a55b621016d5594257ebd606add9ac60fdbe4bf.html#52 })', 'data': 'Error { kind: Script, inner: TransactionScriptError { source: Inputs[0].Type, cause: ValidationFailure: see error code 52 on page https://nervosnetwork.github.io/ckb-script-error-codes/by-data-hash/9dfc82d74276d7d44729fe684a55b621016d5594257ebd606add9ac60fdbe4bf.html#52 } }'}",
+      "baseline": "{'code': -302, 'message': 'TransactionFailedToVerify: Script(TransactionScriptError { source: Inputs[0].Type, cause: ValidationFailure: see error code 52 on page https://nervosnetwork.github.io/ckb-script-error-codes/by-data-hash/3386245724eecceb8158c938719220cadc51006dee5e69e583a9d75f1dfe438b.html#52 })', 'data': 'Error { kind: Script, inner: TransactionScriptError { source: Inputs[0].Type, cause: ValidationFailure: see error code 52 on page https://nervosnetwork.github.io/ckb-script-error-codes/by-data-hash/3386245724eecceb8158c938719220cadc51006dee5e69e583a9d75f1dfe438b.html#52 } }'}"
+    },
+    {
+      "path": "/variants/B/tests/wrong_owner/rejected",
+      "kind": "rejected",
+      "candidate": "{'code': -302, 'message': 'TransactionFailedToVerify: Script(TransactionScriptError { source: Inputs[1].Lock, cause: ValidationFailure: see error code 51 on page https://nervosnetwork.github.io/ckb-script-error-codes/by-data-hash/5091fdcf3a633a64ede3c71bbbe607b3340f91b0a6eb165dfe85581a8ca45b23.html#51 })', 'data': 'Error { kind: Script, inner: TransactionScriptError { source: Inputs[1].Lock, cause: ValidationFailure: see error code 51 on page https://nervosnetwork.github.io/ckb-script-error-codes/by-data-hash/5091fdcf3a633a64ede3c71bbbe607b3340f91b0a6eb165dfe85581a8ca45b23.html#51 } }'}",
+      "baseline": "{'code': -302, 'message': 'TransactionFailedToVerify: Script(TransactionScriptError { source: Inputs[1].Lock, cause: ValidationFailure: see error code 51 on page https://nervosnetwork.github.io/ckb-script-error-codes/by-data-hash/88143c8b3303f1223261364fc932a0c42ce9b4cc76c0e9fc293baabc9eff6367.html#51 })', 'data': 'Error { kind: Script, inner: TransactionScriptError { source: Inputs[1].Lock, cause: ValidationFailure: see error code 51 on page https://nervosnetwork.github.io/ckb-script-error-codes/by-data-hash/88143c8b3303f1223261364fc932a0c42ce9b4cc76c0e9fc293baabc9eff6367.html#51 } }'}"
+    },
+    {
+      "path": "/variants/B/tests/wrong_recipient/rejected",
+      "kind": "rejected",
+      "candidate": "{'code': -302, 'message': 'TransactionFailedToVerify: Script(TransactionScriptError { source: Inputs[0].Type, cause: ValidationFailure: see error code 52 on page https://nervosnetwork.github.io/ckb-script-error-codes/by-data-hash/9dfc82d74276d7d44729fe684a55b621016d5594257ebd606add9ac60fdbe4bf.html#52 })', 'data': 'Error { kind: Script, inner: TransactionScriptError { source: Inputs[0].Type, cause: ValidationFailure: see error code 52 on page https://nervosnetwork.github.io/ckb-script-error-codes/by-data-hash/9dfc82d74276d7d44729fe684a55b621016d5594257ebd606add9ac60fdbe4bf.html#52 } }'}",
+      "baseline": "{'code': -302, 'message': 'TransactionFailedToVerify: Script(TransactionScriptError { source: Inputs[0].Type, cause: ValidationFailure: see error code 52 on page https://nervosnetwork.github.io/ckb-script-error-codes/by-data-hash/3386245724eecceb8158c938719220cadc51006dee5e69e583a9d75f1dfe438b.html#52 })', 'data': 'Error { kind: Script, inner: TransactionScriptError { source: Inputs[0].Type, cause: ValidationFailure: see error code 52 on page https://nervosnetwork.github.io/ckb-script-error-codes/by-data-hash/3386245724eecceb8158c938719220cadc51006dee5e69e583a9d75f1dfe438b.html#52 } }'}"
+    },
+    {
+      "path": "/variants/C/capacity_ckb/custom_code_and_table_cells/composed-fund-lock",
+      "kind": "composed-fund-lock",
+      "candidate": 42453,
+      "baseline": 42461
+    },
+    {
+      "path": "/variants/C/capacity_ckb/custom_code_and_table_cells/quota-adapter",
+      "kind": "quota-adapter",
+      "candidate": 61885,
+      "baseline": 61861
+    },
+    {
+      "path": "/variants/C/code_hashes/composed-fund-lock/bytes",
+      "kind": "bytes",
+      "candidate": 42392,
+      "baseline": 42400
+    },
+    {
+      "path": "/variants/C/code_hashes/composed-fund-lock/ckb_data_hash",
+      "kind": "ckb_data_hash",
+      "candidate": "0xad38d36838df597798a9a763f87c9a9e52dcf9d55dc60b747721aaf6d43b3e2f",
+      "baseline": "0xcfae4d92f791e35474ccd34f88e5b280bace80e4d867c39b7d834dd03c32acee"
+    },
+    {
+      "path": "/variants/C/code_hashes/composed-fund-lock/sha256",
+      "kind": "sha256",
+      "candidate": "6a6ed121239dc7f5e785db8aa88ec46d2a933ccc534279d4910cf809d1a810b8",
+      "baseline": "b0b4a82dc80968ca07f6301ed5bb082b5d2a69c5f6ad93a3eff618f5740f564f"
+    },
+    {
+      "path": "/variants/C/code_hashes/quota-adapter/bytes",
+      "kind": "bytes",
+      "candidate": 61824,
+      "baseline": 61800
+    },
+    {
+      "path": "/variants/C/code_hashes/quota-adapter/ckb_data_hash",
+      "kind": "ckb_data_hash",
+      "candidate": "0x0199007e60b946c6bd0bb87719cccbc4b524b91e265c9a14a7a720643388becf",
+      "baseline": "0x4662f787fdec3478615831108d816c4e68c7d6ab0291c27e4e9ae995570cdb6a"
+    },
+    {
+      "path": "/variants/C/code_hashes/quota-adapter/sha256",
+      "kind": "sha256",
+      "candidate": "bbdf74db5477927bd1ca4ef55775ba254af58a2748976dc246e34e9d0366eae6",
+      "baseline": "3e390697cd063ed0324e013150d0b1881651228e04c791bf7fb02dfdba27fb6e"
+    },
+    {
+      "path": "/variants/C/tests/active_owner_independent_recovery/cycles",
+      "kind": "cycles",
+      "candidate": 1696254,
+      "baseline": 1664564
+    },
+    {
+      "path": "/variants/C/tests/active_owner_independent_recovery/tx_hash",
+      "kind": "tx_hash",
+      "candidate": "0xd27a5417fa8e60edfc69e0ec4c070c2ec9e3a7952590e278ca9b621e34dc86e3",
+      "baseline": "0x253c3b1dcc73c01fe7e861b2c4f0c522227b61dd59e8fc54baa0015f6be6feac"
+    },
+    {
+      "path": "/variants/C/tests/close/cycles",
+      "kind": "cycles",
+      "candidate": 1971802,
+      "baseline": 1978946
+    },
+    {
+      "path": "/variants/C/tests/close/tx_hash",
+      "kind": "tx_hash",
+      "candidate": "0x5d101f94379e760f405bf25a59e9cb9294034325445e8e95c19a7a4b4b616d41",
+      "baseline": "0x73b531f8754a60dbcd8816443ef999801248cf52016879c70a8b87c93f4a1a3d"
+    },
+    {
+      "path": "/variants/C/tests/create/cycles",
+      "kind": "cycles",
+      "candidate": 1971587,
+      "baseline": 1926579
+    },
+    {
+      "path": "/variants/C/tests/create/tx_hash",
+      "kind": "tx_hash",
+      "candidate": "0x22f39ff5cc3114927e1e61dff2fc189028ace7d1fdd002e092e51840a8177105",
+      "baseline": "0xded809efd4294f0aae6d928cde4047f2e2b78ca91f9c113701a2952c9f4be80d"
+    },
+    {
+      "path": "/variants/C/tests/delegate_1/cycles",
+      "kind": "cycles",
+      "candidate": 2067751,
+      "baseline": 2064567
+    },
+    {
+      "path": "/variants/C/tests/delegate_1/tx_hash",
+      "kind": "tx_hash",
+      "candidate": "0x2ddbcf2043ebb051b434f1cb10a001fad9c1d277af933cc2a13cd930e981a50a",
+      "baseline": "0x566109dd075b5c8bee037459b56627a80f752086e100f37d5bf2a7f9bb342a1d"
+    },
+    {
+      "path": "/variants/C/tests/delegate_1_shared_verifier/cycles",
+      "kind": "cycles",
+      "candidate": 2069641,
+      "baseline": 2101467
+    },
+    {
+      "path": "/variants/C/tests/delegate_2_exhaust_allowance/cycles",
+      "kind": "cycles",
+      "candidate": 2080346,
+      "baseline": 2077538
+    },
+    {
+      "path": "/variants/C/tests/delegate_2_exhaust_allowance/tx_hash",
+      "kind": "tx_hash",
+      "candidate": "0x8f5ba9cc90df2a885a5184d99d39310e1173d9125046cc782ef0867b3b6cd9c1",
+      "baseline": "0x06ae90b100e54206174dfb9c312ca38731ba2add006172989270608d1f4dc29a"
+    },
+    {
+      "path": "/variants/C/tests/delegate_2_multi_fund/cycles",
+      "kind": "cycles",
+      "candidate": 2123207,
+      "baseline": 2118911
+    },
+    {
+      "path": "/variants/C/tests/delegate_2_multi_fund/tx_hash",
+      "kind": "tx_hash",
+      "candidate": "0xe335a3d8d886561066401aff3275ef553f15aed26c6b78eb630677c1441e3bf1",
+      "baseline": "0x03b95b248650a69186087b75f3b576a4a5703247f930ea0b9bd1a7bfab3edc3a"
+    },
+    {
+      "path": "/variants/C/tests/delegate_after_close/rejected",
+      "kind": "rejected",
+      "candidate": "{'code': -302, 'message': 'TransactionFailedToVerify: Script(TransactionScriptError { source: Inputs[1].Lock, cause: ValidationFailure: see error code 51 on page https://nervosnetwork.github.io/ckb-script-error-codes/by-data-hash/ad38d36838df597798a9a763f87c9a9e52dcf9d55dc60b747721aaf6d43b3e2f.html#51 })', 'data': 'Error { kind: Script, inner: TransactionScriptError { source: Inputs[1].Lock, cause: ValidationFailure: see error code 51 on page https://nervosnetwork.github.io/ckb-script-error-codes/by-data-hash/ad38d36838df597798a9a763f87c9a9e52dcf9d55dc60b747721aaf6d43b3e2f.html#51 } }'}",
+      "baseline": "{'code': -302, 'message': 'TransactionFailedToVerify: Script(TransactionScriptError { source: Inputs[1].Lock, cause: ValidationFailure: see error code 51 on page https://nervosnetwork.github.io/ckb-script-error-codes/by-data-hash/cfae4d92f791e35474ccd34f88e5b280bace80e4d867c39b7d834dd03c32acee.html#51 })', 'data': 'Error { kind: Script, inner: TransactionScriptError { source: Inputs[1].Lock, cause: ValidationFailure: see error code 51 on page https://nervosnetwork.github.io/ckb-script-error-codes/by-data-hash/cfae4d92f791e35474ccd34f88e5b280bace80e4d867c39b7d834dd03c32acee.html#51 } }'}"
+    },
+    {
+      "path": "/variants/C/tests/deposit/cycles",
+      "kind": "cycles",
+      "candidate": 1651718,
+      "baseline": 1644622
+    },
+    {
+      "path": "/variants/C/tests/deposit/tx_hash",
+      "kind": "tx_hash",
+      "candidate": "0x80c15f84436b8ed4f24e39760d343902cc247823a5a882e3f583edde8a75cd1c",
+      "baseline": "0x5d7b76c38e4c48339c35bb7a1aec492e9cf4a167f5521303d26271e387676404"
+    },
+    {
+      "path": "/variants/C/tests/deposit_for_close/cycles",
+      "kind": "cycles",
+      "candidate": 1657188,
+      "baseline": 1611316
+    },
+    {
+      "path": "/variants/C/tests/deposit_for_close/tx_hash",
+      "kind": "tx_hash",
+      "candidate": "0xf0668be7738f7db62b27a970c2432c476d4aa75987686b0774f07d0b960e8682",
+      "baseline": "0x3e1a60cd3e345f797534a1f9d66662efa0be4c8f38421374ab2559eef735d96f"
+    },
+    {
+      "path": "/variants/C/tests/late_deposit/cycles",
+      "kind": "cycles",
+      "candidate": 1621006,
+      "baseline": 1632613
+    },
+    {
+      "path": "/variants/C/tests/late_deposit/tx_hash",
+      "kind": "tx_hash",
+      "candidate": "0x4f82c5dab83dbf4d104c2b562c7e5f7e5a8738efae5837a040a02236cbfcc3df",
+      "baseline": "0x0e74878ce9a744b5011ddd8c3fbaa4cee2c7f68c1effcce8f720593a43ad9be1"
+    },
+    {
+      "path": "/variants/C/tests/late_owner_recovery/cycles",
+      "kind": "cycles",
+      "candidate": 1674791,
+      "baseline": 1648103
+    },
+    {
+      "path": "/variants/C/tests/late_owner_recovery/tx_hash",
+      "kind": "tx_hash",
+      "candidate": "0x89afd850aed326c82ad41afbc76a083cfc2f0855a3725896b04c2638c8b4e53a",
+      "baseline": "0x7703622b8ad16248c6e9d1a91aef2de391eb44fe2969370ddac1f567feb4f336"
+    },
+    {
+      "path": "/variants/C/tests/malformed_late_deposit/cycles",
+      "kind": "cycles",
+      "candidate": 1642556,
+      "baseline": 1634780
+    },
+    {
+      "path": "/variants/C/tests/malformed_late_deposit/tx_hash",
+      "kind": "tx_hash",
+      "candidate": "0xe6a4d18badc924015804a0bcfa5397bef27fbe68a4ffdc391ebbc159b7d0d01e",
+      "baseline": "0x24e2e64670092f1555f11f7e4d201e62d11a1464745775510eb30ec437cf92c8"
+    },
+    {
+      "path": "/variants/C/tests/malformed_native_recovery/cycles",
+      "kind": "cycles",
+      "candidate": 1690150,
+      "baseline": 1666936
+    },
+    {
+      "path": "/variants/C/tests/malformed_native_recovery/tx_hash",
+      "kind": "tx_hash",
+      "candidate": "0x29292c8266f59c70191ac2508c2dfc65e960c945ebf98f62554623d58367465b",
+      "baseline": "0x60c890b37bfd0d4e938cf9482b6e59427cb917e680fddd4208de326b7c03c415"
+    },
+    {
+      "path": "/variants/C/tests/owner_revocation/cycles",
+      "kind": "cycles",
+      "candidate": 2025503,
+      "baseline": 2046360
+    },
+    {
+      "path": "/variants/C/tests/owner_revocation/tx_hash",
+      "kind": "tx_hash",
+      "candidate": "0x671520dbd43065f5d2fa51e39be775f6d3116db33fcd247a9abfeac2f515259b",
+      "baseline": "0x1af85a0dd7adbb70ea57cecc5e10486a36dd97554213b8b542d56e4a31ff5302"
+    },
+    {
+      "path": "/variants/C/tests/replenishment/cycles",
+      "kind": "cycles",
+      "candidate": 1645723,
+      "baseline": 1636442
+    },
+    {
+      "path": "/variants/C/tests/replenishment/tx_hash",
+      "kind": "tx_hash",
+      "candidate": "0xa0df76b0bd409a1d190887f0baa527dbaacd52a42fb50021eabdf451873fccea",
+      "baseline": "0x67ff7b9742c5a314d21b3d3edad0fe2bea05440de114908b69d1ebafe0e8183f"
+    },
+    {
+      "path": "/variants/C/tests/revocation_control/cycles",
+      "kind": "cycles",
+      "candidate": 2057124,
+      "baseline": 2075824
+    },
+    {
+      "path": "/variants/C/tests/revocation_control/payment_intent/actor",
+      "kind": "actor",
+      "candidate": "0xbcb038e1714010f4537b13c8cd8efb3ac1ad4fbd20d685b982b2b2075e51207b",
+      "baseline": "0x649a8a3c9c4f722eead417b719ef34defcef80c09929e1b56289dc05bbf15abb"
+    },
+    {
+      "path": "/variants/C/tests/revocation_control/payment_intent/fund_inputs/0/tx_hash",
+      "kind": "tx_hash",
+      "candidate": "0x2ddbcf2043ebb051b434f1cb10a001fad9c1d277af933cc2a13cd930e981a50a",
+      "baseline": "0x566109dd075b5c8bee037459b56627a80f752086e100f37d5bf2a7f9bb342a1d"
+    },
+    {
+      "path": "/variants/C/tests/revocation_control/payment_intent/quota_successor_hash",
+      "kind": "quota_successor_hash",
+      "candidate": "0x593b6e621ab2f81c26784be8727a9c92a1ff577ea21d146cbb50e5f444915850",
+      "baseline": "0x1b949bde43e819b3b2dd7d72a1e61869384b54bb92cbb3fb067d6d244f56bbe3"
+    },
+    {
+      "path": "/variants/C/tests/revocation_control/payment_intent/recipient",
+      "kind": "recipient",
+      "candidate": "0xc4ff49d5b793360191e11d78edb5e205c1f403f7bc6b02e9fb5e1d0c16f36728",
+      "baseline": "0xa88ef978ff3a7ad2b99aad030b878f4efaa56239af3c2ac3691ed29332991a26"
+    },
+    {
+      "path": "/variants/C/tests/revoked_delegate/payment_intent/actor",
+      "kind": "actor",
+      "candidate": "0xbcb038e1714010f4537b13c8cd8efb3ac1ad4fbd20d685b982b2b2075e51207b",
+      "baseline": "0x649a8a3c9c4f722eead417b719ef34defcef80c09929e1b56289dc05bbf15abb"
+    },
+    {
+      "path": "/variants/C/tests/revoked_delegate/payment_intent/fund_inputs/0/tx_hash",
+      "kind": "tx_hash",
+      "candidate": "0x2ddbcf2043ebb051b434f1cb10a001fad9c1d277af933cc2a13cd930e981a50a",
+      "baseline": "0x566109dd075b5c8bee037459b56627a80f752086e100f37d5bf2a7f9bb342a1d"
+    },
+    {
+      "path": "/variants/C/tests/revoked_delegate/payment_intent/quota_successor_hash",
+      "kind": "quota_successor_hash",
+      "candidate": "0x6d704e33c9b860a099baf399b14e2a8140135c14a01e0384fed235082da809d9",
+      "baseline": "0x6c2f5fc1bfd00929455912932acf95538f162470d86e30251d892aabb6525013"
+    },
+    {
+      "path": "/variants/C/tests/revoked_delegate/payment_intent/recipient",
+      "kind": "recipient",
+      "candidate": "0xc4ff49d5b793360191e11d78edb5e205c1f403f7bc6b02e9fb5e1d0c16f36728",
+      "baseline": "0xa88ef978ff3a7ad2b99aad030b878f4efaa56239af3c2ac3691ed29332991a26"
+    },
+    {
+      "path": "/variants/C/tests/wrong_owner/rejected",
+      "kind": "rejected",
+      "candidate": "{'code': -302, 'message': 'TransactionFailedToVerify: Script(TransactionScriptError { source: Inputs[1].Lock, cause: ValidationFailure: see error code 51 on page https://nervosnetwork.github.io/ckb-script-error-codes/by-data-hash/ad38d36838df597798a9a763f87c9a9e52dcf9d55dc60b747721aaf6d43b3e2f.html#51 })', 'data': 'Error { kind: Script, inner: TransactionScriptError { source: Inputs[1].Lock, cause: ValidationFailure: see error code 51 on page https://nervosnetwork.github.io/ckb-script-error-codes/by-data-hash/ad38d36838df597798a9a763f87c9a9e52dcf9d55dc60b747721aaf6d43b3e2f.html#51 } }'}",
+      "baseline": "{'code': -302, 'message': 'TransactionFailedToVerify: Script(TransactionScriptError { source: Inputs[1].Lock, cause: ValidationFailure: see error code 51 on page https://nervosnetwork.github.io/ckb-script-error-codes/by-data-hash/cfae4d92f791e35474ccd34f88e5b280bace80e4d867c39b7d834dd03c32acee.html#51 })', 'data': 'Error { kind: Script, inner: TransactionScriptError { source: Inputs[1].Lock, cause: ValidationFailure: see error code 51 on page https://nervosnetwork.github.io/ckb-script-error-codes/by-data-hash/cfae4d92f791e35474ccd34f88e5b280bace80e4d867c39b7d834dd03c32acee.html#51 } }'}"
+    },
+    {
+      "path": "/variants/D/capacity_ckb/custom_code_and_table_cells/composed-fund-lock",
+      "kind": "composed-fund-lock",
+      "candidate": 42453,
+      "baseline": 42461
+    },
+    {
+      "path": "/variants/D/capacity_ckb/custom_code_and_table_cells/quota-adapter",
+      "kind": "quota-adapter",
+      "candidate": 61885,
+      "baseline": 61861
+    },
+    {
+      "path": "/variants/D/code_hashes/composed-fund-lock/bytes",
+      "kind": "bytes",
+      "candidate": 42392,
+      "baseline": 42400
+    },
+    {
+      "path": "/variants/D/code_hashes/composed-fund-lock/ckb_data_hash",
+      "kind": "ckb_data_hash",
+      "candidate": "0xad38d36838df597798a9a763f87c9a9e52dcf9d55dc60b747721aaf6d43b3e2f",
+      "baseline": "0xcfae4d92f791e35474ccd34f88e5b280bace80e4d867c39b7d834dd03c32acee"
+    },
+    {
+      "path": "/variants/D/code_hashes/composed-fund-lock/sha256",
+      "kind": "sha256",
+      "candidate": "6a6ed121239dc7f5e785db8aa88ec46d2a933ccc534279d4910cf809d1a810b8",
+      "baseline": "b0b4a82dc80968ca07f6301ed5bb082b5d2a69c5f6ad93a3eff618f5740f564f"
+    },
+    {
+      "path": "/variants/D/code_hashes/quota-adapter/bytes",
+      "kind": "bytes",
+      "candidate": 61824,
+      "baseline": 61800
+    },
+    {
+      "path": "/variants/D/code_hashes/quota-adapter/ckb_data_hash",
+      "kind": "ckb_data_hash",
+      "candidate": "0x0199007e60b946c6bd0bb87719cccbc4b524b91e265c9a14a7a720643388becf",
+      "baseline": "0x4662f787fdec3478615831108d816c4e68c7d6ab0291c27e4e9ae995570cdb6a"
+    },
+    {
+      "path": "/variants/D/code_hashes/quota-adapter/sha256",
+      "kind": "sha256",
+      "candidate": "bbdf74db5477927bd1ca4ef55775ba254af58a2748976dc246e34e9d0366eae6",
+      "baseline": "3e390697cd063ed0324e013150d0b1881651228e04c791bf7fb02dfdba27fb6e"
+    },
+    {
+      "path": "/variants/D/tests/active_owner_independent_recovery/cycles",
+      "kind": "cycles",
+      "candidate": 1671112,
+      "baseline": 1651553
+    },
+    {
+      "path": "/variants/D/tests/active_owner_independent_recovery/tx_hash",
+      "kind": "tx_hash",
+      "candidate": "0x85242a771c53ef1e3aff922d7b7d762f60dc7d69c6528080ba58e7a600b92f2a",
+      "baseline": "0x51b160c9baa0c7cef5773dd3b819477afc58f79711801cd0f35a30b5b0fd7f72"
+    },
+    {
+      "path": "/variants/D/tests/close/cycles",
+      "kind": "cycles",
+      "candidate": 2188655,
+      "baseline": 2164697
+    },
+    {
+      "path": "/variants/D/tests/close/tx_hash",
+      "kind": "tx_hash",
+      "candidate": "0x02749ab6a1c8debe2b336517fb12b54cc1217fd8df6e373397c599d9db52a850",
+      "baseline": "0xae9ac61d6a9d1380efe93b0da5b3d5035e2fd99a24c7e6ecc8fb2071ca4d03e5"
+    },
+    {
+      "path": "/variants/D/tests/create/cycles",
+      "kind": "cycles",
+      "candidate": 2175986,
+      "baseline": 2167716
+    },
+    {
+      "path": "/variants/D/tests/create/tx_hash",
+      "kind": "tx_hash",
+      "candidate": "0x73c08de1222f78f351cd08cf52e8a922bd8f1ce6ca92924ed8bf171285b15434",
+      "baseline": "0x8f890a9b0d2abdca9a4b35e6e2a6b8f62ff2ad39ed43d70ab65429ff02079c69"
+    },
+    {
+      "path": "/variants/D/tests/delegate_1/cycles",
+      "kind": "cycles",
+      "candidate": 2319179,
+      "baseline": 2332187
+    },
+    {
+      "path": "/variants/D/tests/delegate_1/tx_hash",
+      "kind": "tx_hash",
+      "candidate": "0x6f8bb85a71dce04b42d0ef2e6c01adaee6e0a2f42de1a780ce8549b16fce08ab",
+      "baseline": "0x173c3bc1a1ff6509a4c6f9cbb8eb2cd7a5081d860689dad3e1bdbb0af902d700"
+    },
+    {
+      "path": "/variants/D/tests/delegate_1_shared_verifier/cycles",
+      "kind": "cycles",
+      "candidate": 2388964,
+      "baseline": 2408676
+    },
+    {
+      "path": "/variants/D/tests/delegate_2_exhaust_allowance/cycles",
+      "kind": "cycles",
+      "candidate": 2316283,
+      "baseline": 2321899
+    },
+    {
+      "path": "/variants/D/tests/delegate_2_exhaust_allowance/tx_hash",
+      "kind": "tx_hash",
+      "candidate": "0xde847562fc43ebc42acedaf47908d9168b102ece7728a81c52a7f5a1e82d9206",
+      "baseline": "0x5c301d110622bd8b67a7fb4c18eb48c3614ebdafef5331051c42b18a7f0b01b2"
+    },
+    {
+      "path": "/variants/D/tests/delegate_2_multi_fund/cycles",
+      "kind": "cycles",
+      "candidate": 2429696,
+      "baseline": 2411241
+    },
+    {
+      "path": "/variants/D/tests/delegate_2_multi_fund/tx_hash",
+      "kind": "tx_hash",
+      "candidate": "0x61762aba9808244621b66956285b68056bc50249943d95a8eb03253dbd5672bb",
+      "baseline": "0xa9e3a944d225e16d087323af704868ef2e647e2a248a8f2e29ecf9d256627331"
+    },
+    {
+      "path": "/variants/D/tests/delegate_after_close/rejected",
+      "kind": "rejected",
+      "candidate": "{'code': -302, 'message': 'TransactionFailedToVerify: Script(TransactionScriptError { source: Inputs[1].Lock, cause: ValidationFailure: see error code 51 on page https://nervosnetwork.github.io/ckb-script-error-codes/by-data-hash/ad38d36838df597798a9a763f87c9a9e52dcf9d55dc60b747721aaf6d43b3e2f.html#51 })', 'data': 'Error { kind: Script, inner: TransactionScriptError { source: Inputs[1].Lock, cause: ValidationFailure: see error code 51 on page https://nervosnetwork.github.io/ckb-script-error-codes/by-data-hash/ad38d36838df597798a9a763f87c9a9e52dcf9d55dc60b747721aaf6d43b3e2f.html#51 } }'}",
+      "baseline": "{'code': -302, 'message': 'TransactionFailedToVerify: Script(TransactionScriptError { source: Inputs[1].Lock, cause: ValidationFailure: see error code 51 on page https://nervosnetwork.github.io/ckb-script-error-codes/by-data-hash/cfae4d92f791e35474ccd34f88e5b280bace80e4d867c39b7d834dd03c32acee.html#51 })', 'data': 'Error { kind: Script, inner: TransactionScriptError { source: Inputs[1].Lock, cause: ValidationFailure: see error code 51 on page https://nervosnetwork.github.io/ckb-script-error-codes/by-data-hash/cfae4d92f791e35474ccd34f88e5b280bace80e4d867c39b7d834dd03c32acee.html#51 } }'}"
+    },
+    {
+      "path": "/variants/D/tests/deposit/cycles",
+      "kind": "cycles",
+      "candidate": 1651026,
+      "baseline": 1624692
+    },
+    {
+      "path": "/variants/D/tests/deposit/tx_hash",
+      "kind": "tx_hash",
+      "candidate": "0x365b162d20cf3b7e8b373151e76eaf09835e2f62c5af23500f81e399eb1e99ec",
+      "baseline": "0xb9d0dcf712361dcf70edf700b2f80181329bdcc556b81a97d0eeb25363517eea"
+    },
+    {
+      "path": "/variants/D/tests/deposit_for_close/cycles",
+      "kind": "cycles",
+      "candidate": 1642591,
+      "baseline": 1658068
+    },
+    {
+      "path": "/variants/D/tests/deposit_for_close/tx_hash",
+      "kind": "tx_hash",
+      "candidate": "0x1b2f1b902f15bc70c5a3f0fd8e0c28a3349e5953fd2c35a8f8ec1e833a1f17e4",
+      "baseline": "0xb23f3275fa772d87b1431f0114ca0b581eaf2dcde0ac38e10f04daa37bb03700"
+    },
+    {
+      "path": "/variants/D/tests/late_deposit/cycles",
+      "kind": "cycles",
+      "candidate": 1629410,
+      "baseline": 1627432
+    },
+    {
+      "path": "/variants/D/tests/late_deposit/tx_hash",
+      "kind": "tx_hash",
+      "candidate": "0x5359fc021655a1697e3a5437d815b0d2baeb0498a0e8fd287659e85225f172cf",
+      "baseline": "0x76f8e68e4d94625309b3547de0dc67153e49a87fa08faa3e9593be38db7f1424"
+    },
+    {
+      "path": "/variants/D/tests/late_owner_recovery/cycles",
+      "kind": "cycles",
+      "candidate": 1665677,
+      "baseline": 1658640
+    },
+    {
+      "path": "/variants/D/tests/late_owner_recovery/tx_hash",
+      "kind": "tx_hash",
+      "candidate": "0x638e6e03e0fcddf56c0b0a6e7e611754c91d639b7b53af89a7db8a4581ba92a8",
+      "baseline": "0x0200ce3c986b9677759eb1c5bd07ed74f707213ee0541906b79e968a25a8bf95"
+    },
+    {
+      "path": "/variants/D/tests/malformed_late_deposit/cycles",
+      "kind": "cycles",
+      "candidate": 1634842,
+      "baseline": 1643474
+    },
+    {
+      "path": "/variants/D/tests/malformed_late_deposit/tx_hash",
+      "kind": "tx_hash",
+      "candidate": "0xe646f2e68c4800f32c0431826d42276620bd650a61fdcaeb2cedab686b9ec55b",
+      "baseline": "0x463eb56b540b2e407cb66ff839e2640f82517f2d9b9460e357211327bcba3ba6"
+    },
+    {
+      "path": "/variants/D/tests/malformed_native_recovery/cycles",
+      "kind": "cycles",
+      "candidate": 1664576,
+      "baseline": 1652398
+    },
+    {
+      "path": "/variants/D/tests/malformed_native_recovery/tx_hash",
+      "kind": "tx_hash",
+      "candidate": "0xf7654f269e088f5edd2881dc2f031c8010e36ff61e2d4eae7c8d3c1d906759c3",
+      "baseline": "0x87a81ec07655ec27b35ecd06289da27a9e1e409f221373dd73e20de4b735aafc"
+    },
+    {
+      "path": "/variants/D/tests/owner_revocation/cycles",
+      "kind": "cycles",
+      "candidate": 2280664,
+      "baseline": 2316201
+    },
+    {
+      "path": "/variants/D/tests/owner_revocation/tx_hash",
+      "kind": "tx_hash",
+      "candidate": "0x172b99ceeb128538eee2362bd0b278be77b21e302c00c2af17b4119449574d38",
+      "baseline": "0xd6623fb29dfa262c02e87c38fce7cf1356be12adb6f33e3ba1b0a1de372e3f3f"
+    },
+    {
+      "path": "/variants/D/tests/replenishment/cycles",
+      "kind": "cycles",
+      "candidate": 1650863,
+      "baseline": 1651917
+    },
+    {
+      "path": "/variants/D/tests/replenishment/tx_hash",
+      "kind": "tx_hash",
+      "candidate": "0xea8fb55ec9c4df3674bd6a5344b264aadcd88824dee70db0595559da6c8b1d60",
+      "baseline": "0x7da5a981d5cf684e4950cc511916cab2d466001c021c3a0f0e3e3578a62c9f5d"
+    },
+    {
+      "path": "/variants/D/tests/revocation_control/cycles",
+      "kind": "cycles",
+      "candidate": 2331561,
+      "baseline": 2332422
+    },
+    {
+      "path": "/variants/D/tests/revocation_control/payment_intent/actor",
+      "kind": "actor",
+      "candidate": "0xb96c4beeac50ed7628fa8b9182fc55238249f72ec0ab0922772d0efc59f161ae",
+      "baseline": "0xc6a39b76d87c8e3122e48129ab58822155bb12f49fee6693b7053cb273969c31"
+    },
+    {
+      "path": "/variants/D/tests/revocation_control/payment_intent/fund_inputs/0/tx_hash",
+      "kind": "tx_hash",
+      "candidate": "0x6f8bb85a71dce04b42d0ef2e6c01adaee6e0a2f42de1a780ce8549b16fce08ab",
+      "baseline": "0x173c3bc1a1ff6509a4c6f9cbb8eb2cd7a5081d860689dad3e1bdbb0af902d700"
+    },
+    {
+      "path": "/variants/D/tests/revocation_control/payment_intent/quota_successor_hash",
+      "kind": "quota_successor_hash",
+      "candidate": "0x899863e0a2dc0264bf4f4f5c127b3c0e815ce67571536a3f91cfb382ea7fb246",
+      "baseline": "0x0d9c5d0949659e14f19b1b02efabdeefaf22508d0bd10c0a51cbff307d2536fb"
+    },
+    {
+      "path": "/variants/D/tests/revocation_control/payment_intent/recipient",
+      "kind": "recipient",
+      "candidate": "0x1e69b8c5b6985bda147d5a0ecf820f6c3fa8cf36b89ad3e68c3bff6ca13acff3",
+      "baseline": "0xd92cbd3e4c48aabc23459408241f364a2f32e40acd0f13d0c7c20f28686643af"
+    },
+    {
+      "path": "/variants/D/tests/revoked_delegate/payment_intent/actor",
+      "kind": "actor",
+      "candidate": "0xb96c4beeac50ed7628fa8b9182fc55238249f72ec0ab0922772d0efc59f161ae",
+      "baseline": "0xc6a39b76d87c8e3122e48129ab58822155bb12f49fee6693b7053cb273969c31"
+    },
+    {
+      "path": "/variants/D/tests/revoked_delegate/payment_intent/fund_inputs/0/tx_hash",
+      "kind": "tx_hash",
+      "candidate": "0x6f8bb85a71dce04b42d0ef2e6c01adaee6e0a2f42de1a780ce8549b16fce08ab",
+      "baseline": "0x173c3bc1a1ff6509a4c6f9cbb8eb2cd7a5081d860689dad3e1bdbb0af902d700"
+    },
+    {
+      "path": "/variants/D/tests/revoked_delegate/payment_intent/quota_successor_hash",
+      "kind": "quota_successor_hash",
+      "candidate": "0xc69d5cbce4135c1e8ed32bed67afad0a4464a3ab9d95aaee112500bfd626b387",
+      "baseline": "0xa6045eef66eabfb7a3096ddb328f2135834bdf978fced3a236200f4354ad32c9"
+    },
+    {
+      "path": "/variants/D/tests/revoked_delegate/payment_intent/recipient",
+      "kind": "recipient",
+      "candidate": "0x1e69b8c5b6985bda147d5a0ecf820f6c3fa8cf36b89ad3e68c3bff6ca13acff3",
+      "baseline": "0xd92cbd3e4c48aabc23459408241f364a2f32e40acd0f13d0c7c20f28686643af"
+    },
+    {
+      "path": "/variants/D/tests/wrong_owner/rejected",
+      "kind": "rejected",
+      "candidate": "{'code': -302, 'message': 'TransactionFailedToVerify: Script(TransactionScriptError { source: Inputs[1].Lock, cause: ValidationFailure: see error code 51 on page https://nervosnetwork.github.io/ckb-script-error-codes/by-data-hash/ad38d36838df597798a9a763f87c9a9e52dcf9d55dc60b747721aaf6d43b3e2f.html#51 })', 'data': 'Error { kind: Script, inner: TransactionScriptError { source: Inputs[1].Lock, cause: ValidationFailure: see error code 51 on page https://nervosnetwork.github.io/ckb-script-error-codes/by-data-hash/ad38d36838df597798a9a763f87c9a9e52dcf9d55dc60b747721aaf6d43b3e2f.html#51 } }'}",
+      "baseline": "{'code': -302, 'message': 'TransactionFailedToVerify: Script(TransactionScriptError { source: Inputs[1].Lock, cause: ValidationFailure: see error code 51 on page https://nervosnetwork.github.io/ckb-script-error-codes/by-data-hash/cfae4d92f791e35474ccd34f88e5b280bace80e4d867c39b7d834dd03c32acee.html#51 })', 'data': 'Error { kind: Script, inner: TransactionScriptError { source: Inputs[1].Lock, cause: ValidationFailure: see error code 51 on page https://nervosnetwork.github.io/ckb-script-error-codes/by-data-hash/cfae4d92f791e35474ccd34f88e5b280bace80e4d867c39b7d834dd03c32acee.html#51 } }'}"
+    },
+    {
+      "path": "/variants/E/attachment/after/adapter_table_hash",
+      "kind": "adapter_table_hash",
+      "candidate": "0x6f51934dddbcf04337f6bbd4ff0fa0b6c047b0cde314b64aab19e66e5e2c3528",
+      "baseline": "0x4c58de38c45094a581b36881513afc5086954719668adf74814ad5ed32ddb6f3"
+    },
+    {
+      "path": "/variants/E/attachment/after/fund_lock_hash",
+      "kind": "fund_lock_hash",
+      "candidate": "0xad041dcdd8f851f0bb6131339d11fa2fdcf41a6f5bffda13ab183d6fd6e1bf52",
+      "baseline": "0x1721a42b8b7b8355d80bc06cf53a4990d76a2d4a25872264d83de076de495042"
+    },
+    {
+      "path": "/variants/E/attachment/after/manifest_data_hash",
+      "kind": "manifest_data_hash",
+      "candidate": "0x6526b91ebfbad29d09b609254de9392fd58e80c828da3fd739b392d56170ce18",
+      "baseline": "0xebe46da7778fa2bb62cd7a031652954eac0f1c60f185bf4892e8f727ced149a5"
+    },
+    {
+      "path": "/variants/E/attachment/after/physical_type_hash",
+      "kind": "physical_type_hash",
+      "candidate": "0x7c856d45b363bf83e26246a130b7315994c63cffd5e588cabe446b9cce58ab4c",
+      "baseline": "0xaa29ca7bc46d41f851984b4781407de646098e4e0f32c61626a2990037754c2d"
+    },
+    {
+      "path": "/variants/E/attachment/after/pocket_namespace",
+      "kind": "pocket_namespace",
+      "candidate": "0x96f595acc39aaa55e820694b7da0fa76c90480a4e800387b57c42861d0fb1459",
+      "baseline": "0xfba858054aa92e9330938a45f988ad0b9e29077a4c1d3de28c2d80f0aa11cd60"
+    },
+    {
+      "path": "/variants/E/attachment/after/policy_outpoint/tx_hash",
+      "kind": "tx_hash",
+      "candidate": "0x3ab1df918fceb033f191d3c48800f36e599b45ae7a5dabfd09edff19164064bb",
+      "baseline": "0xfda549abbcd68457cafa32417d04fe3487217116d98ba7cd198b414117e54d5f"
+    },
+    {
+      "path": "/variants/E/attachment/after/quota_state_hash",
+      "kind": "quota_state_hash",
+      "candidate": "0xa804832ca1fc4360d083efaa5607ba1cf52f97d1dd6bf9f04508ab879353e7c8",
+      "baseline": "0xd3b491eeb99326fb11448b8d788cf588c109a4a1e4ed3cd0c4134f25468d9aa1"
+    },
+    {
+      "path": "/variants/E/attachment/before/adapter_table_hash",
+      "kind": "adapter_table_hash",
+      "candidate": "0x6f51934dddbcf04337f6bbd4ff0fa0b6c047b0cde314b64aab19e66e5e2c3528",
+      "baseline": "0x4c58de38c45094a581b36881513afc5086954719668adf74814ad5ed32ddb6f3"
+    },
+    {
+      "path": "/variants/E/attachment/before/fund_lock_hash",
+      "kind": "fund_lock_hash",
+      "candidate": "0xad041dcdd8f851f0bb6131339d11fa2fdcf41a6f5bffda13ab183d6fd6e1bf52",
+      "baseline": "0x1721a42b8b7b8355d80bc06cf53a4990d76a2d4a25872264d83de076de495042"
+    },
+    {
+      "path": "/variants/E/attachment/before/manifest_data_hash",
+      "kind": "manifest_data_hash",
+      "candidate": "0x3a8587cbd3d80f3503483b6e24d0d0793e8988444425cce2ce4c17e56b57d924",
+      "baseline": "0x9a733d8821ecfc1b4884548da1c5830b27416a2aefe14cc3e8894b2d4ad1ab6b"
+    },
+    {
+      "path": "/variants/E/attachment/before/physical_type_hash",
+      "kind": "physical_type_hash",
+      "candidate": "0x7c856d45b363bf83e26246a130b7315994c63cffd5e588cabe446b9cce58ab4c",
+      "baseline": "0xaa29ca7bc46d41f851984b4781407de646098e4e0f32c61626a2990037754c2d"
+    },
+    {
+      "path": "/variants/E/attachment/before/pocket_namespace",
+      "kind": "pocket_namespace",
+      "candidate": "0x96f595acc39aaa55e820694b7da0fa76c90480a4e800387b57c42861d0fb1459",
+      "baseline": "0xfba858054aa92e9330938a45f988ad0b9e29077a4c1d3de28c2d80f0aa11cd60"
+    },
+    {
+      "path": "/variants/E/attachment/before/policy_outpoint/tx_hash",
+      "kind": "tx_hash",
+      "candidate": "0xa95b74aaf43817ae21e7f24f3c6d53fa39d0e0c8cb9e9e38033ed43be9e38667",
+      "baseline": "0xeef902eb63e920355dcddbfd8f4c83d293630e460fbafd914d9b7cd900065984"
+    },
+    {
+      "path": "/variants/E/attachment/before/quota_state_hash",
+      "kind": "quota_state_hash",
+      "candidate": "0xa804832ca1fc4360d083efaa5607ba1cf52f97d1dd6bf9f04508ab879353e7c8",
+      "baseline": "0xd3b491eeb99326fb11448b8d788cf588c109a4a1e4ed3cd0c4134f25468d9aa1"
+    },
+    {
+      "path": "/variants/E/capacity_ckb/custom_code_and_table_cells/composed-fund-lock",
+      "kind": "composed-fund-lock",
+      "candidate": 42453,
+      "baseline": 42461
+    },
+    {
+      "path": "/variants/E/capacity_ckb/custom_code_and_table_cells/quota-adapter",
+      "kind": "quota-adapter",
+      "candidate": 61885,
+      "baseline": 61861
+    },
+    {
+      "path": "/variants/E/code_hashes/composed-fund-lock/bytes",
+      "kind": "bytes",
+      "candidate": 42392,
+      "baseline": 42400
+    },
+    {
+      "path": "/variants/E/code_hashes/composed-fund-lock/ckb_data_hash",
+      "kind": "ckb_data_hash",
+      "candidate": "0xad38d36838df597798a9a763f87c9a9e52dcf9d55dc60b747721aaf6d43b3e2f",
+      "baseline": "0xcfae4d92f791e35474ccd34f88e5b280bace80e4d867c39b7d834dd03c32acee"
+    },
+    {
+      "path": "/variants/E/code_hashes/composed-fund-lock/sha256",
+      "kind": "sha256",
+      "candidate": "6a6ed121239dc7f5e785db8aa88ec46d2a933ccc534279d4910cf809d1a810b8",
+      "baseline": "b0b4a82dc80968ca07f6301ed5bb082b5d2a69c5f6ad93a3eff618f5740f564f"
+    },
+    {
+      "path": "/variants/E/code_hashes/quota-adapter/bytes",
+      "kind": "bytes",
+      "candidate": 61824,
+      "baseline": 61800
+    },
+    {
+      "path": "/variants/E/code_hashes/quota-adapter/ckb_data_hash",
+      "kind": "ckb_data_hash",
+      "candidate": "0x0199007e60b946c6bd0bb87719cccbc4b524b91e265c9a14a7a720643388becf",
+      "baseline": "0x4662f787fdec3478615831108d816c4e68c7d6ab0291c27e4e9ae995570cdb6a"
+    },
+    {
+      "path": "/variants/E/code_hashes/quota-adapter/sha256",
+      "kind": "sha256",
+      "candidate": "bbdf74db5477927bd1ca4ef55775ba254af58a2748976dc246e34e9d0366eae6",
+      "baseline": "3e390697cd063ed0324e013150d0b1881651228e04c791bf7fb02dfdba27fb6e"
+    },
+    {
+      "path": "/variants/E/tests/above_cap_after_attachment/payment_intent/actor",
+      "kind": "actor",
+      "candidate": "0xb10bf8724b9d5604a0d1b233fb9cb6213329921890b71765e6f3a2ea1efd4c72",
+      "baseline": "0xd09c8e873475d9697b8d19d4f30ebe427ed0f24c259fdb00c8cd9b2ed28a3608"
+    },
+    {
+      "path": "/variants/E/tests/above_cap_after_attachment/payment_intent/fund_inputs/0/tx_hash",
+      "kind": "tx_hash",
+      "candidate": "0xa95b74aaf43817ae21e7f24f3c6d53fa39d0e0c8cb9e9e38033ed43be9e38667",
+      "baseline": "0xeef902eb63e920355dcddbfd8f4c83d293630e460fbafd914d9b7cd900065984"
+    },
+    {
+      "path": "/variants/E/tests/above_cap_after_attachment/payment_intent/quota_successor_hash",
+      "kind": "quota_successor_hash",
+      "candidate": "0x7fb144932696bebd2c90550af391068511cbe6e24ea05690b781945755e235f7",
+      "baseline": "0x32d586cfe8f00a93252c4c9454c2463374ece32f58caa4aef30ba7bb92dd1ef2"
+    },
+    {
+      "path": "/variants/E/tests/above_cap_after_attachment/payment_intent/recipient",
+      "kind": "recipient",
+      "candidate": "0xcc7ba1b30eb6a6b2ef417b2996c9bf0bd44dda1d2056c2985978a2b83137440f",
+      "baseline": "0x7f80c92419400f796dae0e934f57ae49fabe1232fe5459d1db7f4a7b9d6f67c6"
+    },
+    {
+      "path": "/variants/E/tests/above_cap_before_attachment/cycles",
+      "kind": "cycles",
+      "candidate": 2082915,
+      "baseline": 2072142
+    },
+    {
+      "path": "/variants/E/tests/above_cap_before_attachment/payment_intent/actor",
+      "kind": "actor",
+      "candidate": "0xb10bf8724b9d5604a0d1b233fb9cb6213329921890b71765e6f3a2ea1efd4c72",
+      "baseline": "0xd09c8e873475d9697b8d19d4f30ebe427ed0f24c259fdb00c8cd9b2ed28a3608"
+    },
+    {
+      "path": "/variants/E/tests/above_cap_before_attachment/payment_intent/fund_inputs/0/tx_hash",
+      "kind": "tx_hash",
+      "candidate": "0xa95b74aaf43817ae21e7f24f3c6d53fa39d0e0c8cb9e9e38033ed43be9e38667",
+      "baseline": "0xeef902eb63e920355dcddbfd8f4c83d293630e460fbafd914d9b7cd900065984"
+    },
+    {
+      "path": "/variants/E/tests/above_cap_before_attachment/payment_intent/quota_successor_hash",
+      "kind": "quota_successor_hash",
+      "candidate": "0x7fb144932696bebd2c90550af391068511cbe6e24ea05690b781945755e235f7",
+      "baseline": "0x32d586cfe8f00a93252c4c9454c2463374ece32f58caa4aef30ba7bb92dd1ef2"
+    },
+    {
+      "path": "/variants/E/tests/above_cap_before_attachment/payment_intent/recipient",
+      "kind": "recipient",
+      "candidate": "0xcc7ba1b30eb6a6b2ef417b2996c9bf0bd44dda1d2056c2985978a2b83137440f",
+      "baseline": "0x7f80c92419400f796dae0e934f57ae49fabe1232fe5459d1db7f4a7b9d6f67c6"
+    },
+    {
+      "path": "/variants/E/tests/active_owner_independent_recovery/cycles",
+      "kind": "cycles",
+      "candidate": 1670075,
+      "baseline": 1665218
+    },
+    {
+      "path": "/variants/E/tests/active_owner_independent_recovery/tx_hash",
+      "kind": "tx_hash",
+      "candidate": "0xaa6596004bd4076c6e6a5c0b820f09b9aa6df9527b27169042b6fc928f573fa8",
+      "baseline": "0x1be353d67fb6382492f533e30bad7f46da8feee75d6eb523a474e4f0757047e3"
+    },
+    {
+      "path": "/variants/E/tests/attach_cap/cycles",
+      "kind": "cycles",
+      "candidate": 2244980,
+      "baseline": 2258804
+    },
+    {
+      "path": "/variants/E/tests/attach_cap/tx_hash",
+      "kind": "tx_hash",
+      "candidate": "0x3ab1df918fceb033f191d3c48800f36e599b45ae7a5dabfd09edff19164064bb",
+      "baseline": "0xfda549abbcd68457cafa32417d04fe3487217116d98ba7cd198b414117e54d5f"
+    },
+    {
+      "path": "/variants/E/tests/close/cycles",
+      "kind": "cycles",
+      "candidate": 2190619,
+      "baseline": 2186770
+    },
+    {
+      "path": "/variants/E/tests/close/tx_hash",
+      "kind": "tx_hash",
+      "candidate": "0xe715b0ced40856140a1522849837739f73cbcfb6e4fa3ab8032ec6d02cf07459",
+      "baseline": "0xd4d647c47775e683a5429ff84a08aaf0674338491997deb745050fcf5252b796"
+    },
+    {
+      "path": "/variants/E/tests/create/cycles",
+      "kind": "cycles",
+      "candidate": 1927825,
+      "baseline": 1955313
+    },
+    {
+      "path": "/variants/E/tests/create/tx_hash",
+      "kind": "tx_hash",
+      "candidate": "0xcdaeebf040a7932b07ad43f7ffe14257a334d99a70ef851f414be34e885e83d0",
+      "baseline": "0xc8eab703ac0ed69a1917d9e41829f41a753b725690db23445eb56b3df420955f"
+    },
+    {
+      "path": "/variants/E/tests/delegate_1/cycles",
+      "kind": "cycles",
+      "candidate": 2072601,
+      "baseline": 2070750
+    },
+    {
+      "path": "/variants/E/tests/delegate_1/tx_hash",
+      "kind": "tx_hash",
+      "candidate": "0xa95b74aaf43817ae21e7f24f3c6d53fa39d0e0c8cb9e9e38033ed43be9e38667",
+      "baseline": "0xeef902eb63e920355dcddbfd8f4c83d293630e460fbafd914d9b7cd900065984"
+    },
+    {
+      "path": "/variants/E/tests/delegate_1_shared_verifier/cycles",
+      "kind": "cycles",
+      "candidate": 2121658,
+      "baseline": 2124378
+    },
+    {
+      "path": "/variants/E/tests/delegate_2_exhaust_allowance/cycles",
+      "kind": "cycles",
+      "candidate": 2309755,
+      "baseline": 2334988
+    },
+    {
+      "path": "/variants/E/tests/delegate_2_exhaust_allowance/tx_hash",
+      "kind": "tx_hash",
+      "candidate": "0x204b2946e694d82788fba9a8d5b4c01f4f47e5d51b24a8df3b9e42371315dbb7",
+      "baseline": "0xa9925884451c245346bda0e2d0c510ff89917a75dadb734e5ff7c98553970fc2"
+    },
+    {
+      "path": "/variants/E/tests/delegate_2_multi_fund/cycles",
+      "kind": "cycles",
+      "candidate": 2406699,
+      "baseline": 2389752
+    },
+    {
+      "path": "/variants/E/tests/delegate_2_multi_fund/tx_hash",
+      "kind": "tx_hash",
+      "candidate": "0x292ec7e3520440c03d3256974a783ebcd94348840b54aa0aaf5aa445fc1046cd",
+      "baseline": "0x32b6d7418527a5c76699ac1e4be37e2bddeed52d3381b919d4746c6984bdfd84"
+    },
+    {
+      "path": "/variants/E/tests/delegate_after_close/rejected",
+      "kind": "rejected",
+      "candidate": "{'code': -302, 'message': 'TransactionFailedToVerify: Script(TransactionScriptError { source: Inputs[1].Lock, cause: ValidationFailure: see error code 51 on page https://nervosnetwork.github.io/ckb-script-error-codes/by-data-hash/ad38d36838df597798a9a763f87c9a9e52dcf9d55dc60b747721aaf6d43b3e2f.html#51 })', 'data': 'Error { kind: Script, inner: TransactionScriptError { source: Inputs[1].Lock, cause: ValidationFailure: see error code 51 on page https://nervosnetwork.github.io/ckb-script-error-codes/by-data-hash/ad38d36838df597798a9a763f87c9a9e52dcf9d55dc60b747721aaf6d43b3e2f.html#51 } }'}",
+      "baseline": "{'code': -302, 'message': 'TransactionFailedToVerify: Script(TransactionScriptError { source: Inputs[1].Lock, cause: ValidationFailure: see error code 51 on page https://nervosnetwork.github.io/ckb-script-error-codes/by-data-hash/cfae4d92f791e35474ccd34f88e5b280bace80e4d867c39b7d834dd03c32acee.html#51 })', 'data': 'Error { kind: Script, inner: TransactionScriptError { source: Inputs[1].Lock, cause: ValidationFailure: see error code 51 on page https://nervosnetwork.github.io/ckb-script-error-codes/by-data-hash/cfae4d92f791e35474ccd34f88e5b280bace80e4d867c39b7d834dd03c32acee.html#51 } }'}"
+    },
+    {
+      "path": "/variants/E/tests/deposit/cycles",
+      "kind": "cycles",
+      "candidate": 1640192,
+      "baseline": 1651977
+    },
+    {
+      "path": "/variants/E/tests/deposit/tx_hash",
+      "kind": "tx_hash",
+      "candidate": "0x930cced6d6d2c358559d2c226ee0655227f1e3d2637d31d5653ed14bc195eb10",
+      "baseline": "0x239f0b0519faf92734d4d198adf4a65d91b0b8fef2b0594460f780875c75457d"
+    },
+    {
+      "path": "/variants/E/tests/deposit_for_close/cycles",
+      "kind": "cycles",
+      "candidate": 1653474,
+      "baseline": 1634979
+    },
+    {
+      "path": "/variants/E/tests/deposit_for_close/tx_hash",
+      "kind": "tx_hash",
+      "candidate": "0xf7d7b1e3c61f64c12035a20a0fb06c43afb4ede3763e0fd6f6478df5aa03ae8a",
+      "baseline": "0x76650f43f96a94f1e628f833f9992ca46386879be25ab7f269a0c7f1dd6af78b"
+    },
+    {
+      "path": "/variants/E/tests/late_deposit/cycles",
+      "kind": "cycles",
+      "candidate": 1652389,
+      "baseline": 1626330
+    },
+    {
+      "path": "/variants/E/tests/late_deposit/tx_hash",
+      "kind": "tx_hash",
+      "candidate": "0x88ed3a920b31da02850c1cf7887ee14633309edbceb3a3972dfdd9796e7ac9f9",
+      "baseline": "0xe45660bf9c99fee54c1707c80c927c872f6983348da377e3917353674fc92fec"
+    },
+    {
+      "path": "/variants/E/tests/late_owner_recovery/cycles",
+      "kind": "cycles",
+      "candidate": 1646646,
+      "baseline": 1658936
+    },
+    {
+      "path": "/variants/E/tests/late_owner_recovery/tx_hash",
+      "kind": "tx_hash",
+      "candidate": "0x5395f12d9aeab40761076431ddd67c3b617e5f7df2b7571f79923ebd0c5d732e",
+      "baseline": "0xaa42b680f8d10423058716baea665270712393e42cd6c4019c9e54b018c39fc4"
+    },
+    {
+      "path": "/variants/E/tests/malformed_late_deposit/cycles",
+      "kind": "cycles",
+      "candidate": 1633203,
+      "baseline": 1645358
+    },
+    {
+      "path": "/variants/E/tests/malformed_late_deposit/tx_hash",
+      "kind": "tx_hash",
+      "candidate": "0xc2f1953a6d74eccb583e4b71cbb5925e66e3e12501f0df818261ac0090ea559c",
+      "baseline": "0x5603c41519be9c1ee09f0539988812ac26bd15e0ad57042a6c8ebce8386ba3af"
+    },
+    {
+      "path": "/variants/E/tests/malformed_native_recovery/cycles",
+      "kind": "cycles",
+      "candidate": 1658878,
+      "baseline": 1684877
+    },
+    {
+      "path": "/variants/E/tests/malformed_native_recovery/tx_hash",
+      "kind": "tx_hash",
+      "candidate": "0x35cb67391c1e1e94c713f611ab55df1a8e79fffd77b947459c52dd6c0d54574a",
+      "baseline": "0x865526f6406dd63a74e0521a3f77b6535db5b46930e172949df609d082496b5e"
+    },
+    {
+      "path": "/variants/E/tests/owner_revocation/cycles",
+      "kind": "cycles",
+      "candidate": 2300412,
+      "baseline": 2275501
+    },
+    {
+      "path": "/variants/E/tests/owner_revocation/tx_hash",
+      "kind": "tx_hash",
+      "candidate": "0x658361d1dd584b9684f1b0789e0f187839514acaf2c1eaa71f794e47c301c7b2",
+      "baseline": "0x8db358c0915d5fbd733068093b033ba3f33b7e20c5c934299a8615f51e19da64"
+    },
+    {
+      "path": "/variants/E/tests/replenishment/cycles",
+      "kind": "cycles",
+      "candidate": 1651485,
+      "baseline": 1637062
+    },
+    {
+      "path": "/variants/E/tests/replenishment/tx_hash",
+      "kind": "tx_hash",
+      "candidate": "0x4ff9e9f767df4251eab8355664a8d22694c3a229002fb22d5fc994e06524dbf5",
+      "baseline": "0x0e06000a873201560d187503cf80af97cdc64a72d87dc26010171150bbb04eaf"
+    },
+    {
+      "path": "/variants/E/tests/revocation_control/cycles",
+      "kind": "cycles",
+      "candidate": 2333663,
+      "baseline": 2329187
+    },
+    {
+      "path": "/variants/E/tests/revocation_control/payment_intent/actor",
+      "kind": "actor",
+      "candidate": "0xb10bf8724b9d5604a0d1b233fb9cb6213329921890b71765e6f3a2ea1efd4c72",
+      "baseline": "0xd09c8e873475d9697b8d19d4f30ebe427ed0f24c259fdb00c8cd9b2ed28a3608"
+    },
+    {
+      "path": "/variants/E/tests/revocation_control/payment_intent/fund_inputs/0/tx_hash",
+      "kind": "tx_hash",
+      "candidate": "0xa95b74aaf43817ae21e7f24f3c6d53fa39d0e0c8cb9e9e38033ed43be9e38667",
+      "baseline": "0xeef902eb63e920355dcddbfd8f4c83d293630e460fbafd914d9b7cd900065984"
+    },
+    {
+      "path": "/variants/E/tests/revocation_control/payment_intent/quota_successor_hash",
+      "kind": "quota_successor_hash",
+      "candidate": "0x8299e5643eb841275f659533bff7bc97bdeac23d633fcf7f50c021d4fdd4546e",
+      "baseline": "0x5d46171e233d05042d0358cb3b199084ac6387571c81dbfc0707f579c98dfa9a"
+    },
+    {
+      "path": "/variants/E/tests/revocation_control/payment_intent/recipient",
+      "kind": "recipient",
+      "candidate": "0xcc7ba1b30eb6a6b2ef417b2996c9bf0bd44dda1d2056c2985978a2b83137440f",
+      "baseline": "0x7f80c92419400f796dae0e934f57ae49fabe1232fe5459d1db7f4a7b9d6f67c6"
+    },
+    {
+      "path": "/variants/E/tests/revoked_delegate/payment_intent/actor",
+      "kind": "actor",
+      "candidate": "0xb10bf8724b9d5604a0d1b233fb9cb6213329921890b71765e6f3a2ea1efd4c72",
+      "baseline": "0xd09c8e873475d9697b8d19d4f30ebe427ed0f24c259fdb00c8cd9b2ed28a3608"
+    },
+    {
+      "path": "/variants/E/tests/revoked_delegate/payment_intent/fund_inputs/0/tx_hash",
+      "kind": "tx_hash",
+      "candidate": "0xa95b74aaf43817ae21e7f24f3c6d53fa39d0e0c8cb9e9e38033ed43be9e38667",
+      "baseline": "0xeef902eb63e920355dcddbfd8f4c83d293630e460fbafd914d9b7cd900065984"
+    },
+    {
+      "path": "/variants/E/tests/revoked_delegate/payment_intent/quota_successor_hash",
+      "kind": "quota_successor_hash",
+      "candidate": "0x1ec1e37f2bbba7a2873ab982e5aa949f349e59fab08c2667a79feed3ce38e0d0",
+      "baseline": "0x42765c785a306f1e434b050b10b8dddf7b538413bad5056a5a67f22a8d34bcbd"
+    },
+    {
+      "path": "/variants/E/tests/revoked_delegate/payment_intent/recipient",
+      "kind": "recipient",
+      "candidate": "0xcc7ba1b30eb6a6b2ef417b2996c9bf0bd44dda1d2056c2985978a2b83137440f",
+      "baseline": "0x7f80c92419400f796dae0e934f57ae49fabe1232fe5459d1db7f4a7b9d6f67c6"
+    },
+    {
+      "path": "/variants/E/tests/within_cap_before_attachment/cycles",
+      "kind": "cycles",
+      "candidate": 2057908,
+      "baseline": 2070888
+    },
+    {
+      "path": "/variants/E/tests/within_cap_before_attachment/payment_intent/actor",
+      "kind": "actor",
+      "candidate": "0xb10bf8724b9d5604a0d1b233fb9cb6213329921890b71765e6f3a2ea1efd4c72",
+      "baseline": "0xd09c8e873475d9697b8d19d4f30ebe427ed0f24c259fdb00c8cd9b2ed28a3608"
+    },
+    {
+      "path": "/variants/E/tests/within_cap_before_attachment/payment_intent/fund_inputs/0/tx_hash",
+      "kind": "tx_hash",
+      "candidate": "0xa95b74aaf43817ae21e7f24f3c6d53fa39d0e0c8cb9e9e38033ed43be9e38667",
+      "baseline": "0xeef902eb63e920355dcddbfd8f4c83d293630e460fbafd914d9b7cd900065984"
+    },
+    {
+      "path": "/variants/E/tests/within_cap_before_attachment/payment_intent/quota_successor_hash",
+      "kind": "quota_successor_hash",
+      "candidate": "0x8299e5643eb841275f659533bff7bc97bdeac23d633fcf7f50c021d4fdd4546e",
+      "baseline": "0x5d46171e233d05042d0358cb3b199084ac6387571c81dbfc0707f579c98dfa9a"
+    },
+    {
+      "path": "/variants/E/tests/within_cap_before_attachment/payment_intent/recipient",
+      "kind": "recipient",
+      "candidate": "0xcc7ba1b30eb6a6b2ef417b2996c9bf0bd44dda1d2056c2985978a2b83137440f",
+      "baseline": "0x7f80c92419400f796dae0e934f57ae49fabe1232fe5459d1db7f4a7b9d6f67c6"
+    },
+    {
+      "path": "/variants/E/tests/wrong_owner/rejected",
+      "kind": "rejected",
+      "candidate": "{'code': -302, 'message': 'TransactionFailedToVerify: Script(TransactionScriptError { source: Inputs[1].Lock, cause: ValidationFailure: see error code 51 on page https://nervosnetwork.github.io/ckb-script-error-codes/by-data-hash/ad38d36838df597798a9a763f87c9a9e52dcf9d55dc60b747721aaf6d43b3e2f.html#51 })', 'data': 'Error { kind: Script, inner: TransactionScriptError { source: Inputs[1].Lock, cause: ValidationFailure: see error code 51 on page https://nervosnetwork.github.io/ckb-script-error-codes/by-data-hash/ad38d36838df597798a9a763f87c9a9e52dcf9d55dc60b747721aaf6d43b3e2f.html#51 } }'}",
+      "baseline": "{'code': -302, 'message': 'TransactionFailedToVerify: Script(TransactionScriptError { source: Inputs[1].Lock, cause: ValidationFailure: see error code 51 on page https://nervosnetwork.github.io/ckb-script-error-codes/by-data-hash/cfae4d92f791e35474ccd34f88e5b280bace80e4d867c39b7d834dd03c32acee.html#51 })', 'data': 'Error { kind: Script, inner: TransactionScriptError { source: Inputs[1].Lock, cause: ValidationFailure: see error code 51 on page https://nervosnetwork.github.io/ckb-script-error-codes/by-data-hash/cfae4d92f791e35474ccd34f88e5b280bace80e4d867c39b7d834dd03c32acee.html#51 } }'}"
+    }
+  ]
+}
